@@ -1,0 +1,199 @@
+{
+  "weekOf": "2026-11-30",
+  "generatedAt": "2026-11-30T23:06:13.385Z",
+  "source": "auto-weekly",
+  "summary": "Ten ideas targeting FastStrat's largest absolute ranking gaps — the 73-position prompt engineering void, the brand-partnership case study desert, and the buyer-side AI pricing blind spot — anchored in competitor content holes confirmed by live web research. (2 idea(s) descartada(s): 2 por repetir algo ya propuesto o escrito, 0 por pisarse con otro título.)",
+  "research": {
+    "competitors": [
+      "Jasper, HubSpot Breeze, Writesonic, and Copy.ai are all producing 2026 'best AI tool' listicles targeting SMB content teams, but almost none go deep on email marketing or paid-ad copy workflows specifically — performance-marketing use cases remain largely unclaimed across all four blogs.",
+      "Copy.ai has pivoted its blog almost entirely to GTM workflow automation content, pulling away from tool-vs-tool comparisons; this opens a gap for channel-specific head-to-heads (email, paid ads) that neither Copy.ai nor Jasper is filling with original test data.",
+      "Thin-content domains (apexbusinesstech.com, honestaiguide.com, brightseotools.com) are ranking for 'jasper vs copyai 2026' and 'claude vs chatgpt for marketing 2026' with 1,000–1,500-word posts and no proprietary data — all are displaceable with a single tested, methodology-backed piece from FastStrat.",
+      "No major competitor — Unbounce, Instapage, HubSpot, or the AI tool blogs — is publishing SMB landing page example galleries annotated for GEO/AI search signals; existing example content is either tool-vendor showcases or generic conversion lists, leaving an editorial gap FastStrat can own with a third pillar for its landing page cluster."
+    ],
+    "trends": [
+      "GEO/AEO is reporting 800% LLM referral traffic growth in 2026 — SMBs that actively manage AI citations are emerging as a new class of organic outperformer in zero-click SERPs, making 'AI search visibility' a first-class metric alongside traditional SEO rankings.",
+      "Agentic AI for SMBs is maturing from chatbot experiments to fully autonomous campaign workflows starting at $20/month — the 2026 narrative has shifted from 'AI automation tools' to 'AI agents that run entire marketing channels unsupervised,' reshaping how SMBs budget and staff.",
+      "US social commerce sales surpassed $100 billion in 2026, with TikTok Shop and Instagram Shopping integrations into AI agents becoming the top SMB conversion channel question heading into Q1 2027; Mexico is an outlier where WhatsApp + Facebook still outperform short-form video commerce.",
+      "AI hallucination risk has escalated to a CFO-level concern — $67.4B in estimated 2024 business losses attributed to hallucinations makes brand safety in AI-generated outbound marketing a top-5 SMB risk topic in 2026, moving from 'best practice' to 'operational requirement.'",
+      "Prompt engineering as a job title fell 40% from 2024 to 2025 but LinkedIn skills demand rose 135% over the same period — the market story has shifted from 'hire a specialist' to 'every SMB marketer must hold this skill,' making it a productivity and ROI topic rather than a hiring one."
+    ]
+  },
+  "ideas": [
+    {
+      "title": "SMB Brand Partnership Case Studies in 2026: 8 AI-Assisted Collaborations With Real Revenue Data",
+      "slug": "smb-brand-partnership-case-studies-2026-8-ai-assisted",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "brand partnership case study",
+      "intent": "research / MOFU evidence gathering before proposing a co-marketing initiative internally",
+      "rationale": "The GSC signals 'brand collaboration case studies' (pos 66.4, 67 impr) and 'brand partnership case study' (pos 66.0, 60 impr) represent the largest absolute ranking gap in the entire export, while the previously proposed FastStrat piece 'Co-Marketing for SMBs in 2026: How to Find, Pitch, and Execute' is a tactical how-to — this idea is an evidence-first storytelling piece that serves a materially different reader at a different funnel stage. [La demanda cae 100% interanual y está en 0/100 de su máximo: prioridad bajada.]",
+      "keywordRationale": "Someone searching 'brand partnership case study' is past the concept stage and needs proof that co-marketing works at SMB scale before committing resources or selling the idea upward. Every result currently ranking today features enterprise examples — IBM + Adobe, Cadbury + influencers — with no adaptation for businesses with $5K–$50K marketing budgets, making a curated set of small-business-sized annotated case studies an instant SERP winner.",
+      "outline": [
+        "Why AI Is Making Brand Collaborations Operationally Viable for SMBs Without Agencies",
+        "Case Studies 1–3: Product Bundle Partnerships That Generated 25%+ Sales Lifts",
+        "Case Studies 4–6: Content Co-Creation Collaborations With Shared Audience Growth Data",
+        "Case Studies 7–8: Partnerships That Failed — What They Cost and What the Data Revealed",
+        "The 3 AI Tools That Made Every One of These Partnerships Manageable at SMB Scale"
+      ],
+      "trend": {
+        "direccion": "baja",
+        "cambioAnual": -100,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Is Prompt Engineering a Dying Skill for Marketers — or the Most Underrated One? What 2026 Market Data Says",
+      "slug": "prompt-engineering-dying-skill-marketers-most-underrated-one",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "prompt engineering market",
+      "intent": "research / trend analysis for marketers deciding whether to invest in learning or hiring for prompt skills",
+      "rationale": "The query 'prompt engineering market' has 135 impressions at pos 73.0 — the single largest absolute ranking gap in this GSC export — and no existing FastStrat article addresses it: the published 'Prompt Engineering for Marketers: The Blueprint for SEO & Content' is a skills how-to, while this targets the market trends, demand signals, and ROI data that someone evaluating the skill's strategic value actually needs. [La demanda cae 98% interanual y está en 0/100 de su máximo: prioridad bajada.]",
+      "keywordRationale": "Someone searching 'prompt engineering market' is researching whether to invest budget, time, or hiring capacity in this competency — they want market size, job demand curves, and B2B ROI data, not a tutorial on how to write better prompts. The data tension is genuinely surprising (job titles down 40%, LinkedIn skills demand up 135%, $1.52B market in 2026), which makes this a featured-snippet-worthy piece that no current result satisfies in one place.",
+      "outline": [
+        "The Paradox: Prompt Engineering Job Titles Are Down 40% but Skills Demand Is Up 135%",
+        "Market Size and Growth Rate: What $1.5 Billion in 2026 Actually Means for Marketing Teams",
+        "Where Prompt Skills Deliver the Highest ROI Across a Marketing Stack",
+        "The Specific Prompt Competencies B2B Marketers Should Build — vs. What They Can Delegate to Agents",
+        "Verdict: Dead Job Title, Essential Skill — How to Position Prompt Engineering on a Lean SMB Team"
+      ],
+      "trend": {
+        "direccion": "baja",
+        "cambioAnual": -98,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "7 Free AI Audit Tools That Reveal Exactly Where Your SMB Is Losing Visibility in 2026 — No Agency Required",
+      "slug": "7-free-ai-audit-tools-reveal-exactly-where-your-smb-losing",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "free ai audits",
+      "intent": "informational / TOFU tool discovery for SMBs trying to self-diagnose before spending on optimization",
+      "rationale": "The query 'free ai audits' sits at pos 14.7 in striking distance; the published FastStrat piece 'AI Website Audit Tool with Scorecard: The SMB Self-Audit Guide for 2026' presents a single methodology, while this round-up targets a broader category intent — people who want to know what free options exist across SEO, GEO/AI search visibility, and landing page audits before committing to any one approach.",
+      "keywordRationale": "The person searching 'free ai audits' is an SMB owner or lean team trying to self-diagnose before spending money, and they want a list of tools they can run today, not a methodology essay. Current results mix enterprise tools and generic listicles with no clear SMB lens or task-based guidance; a focused round-up organized by audit type — SEO gaps, AI search visibility score, landing page structure — would immediately outperform the existing mix.",
+      "outline": [
+        "Why Running a Free Audit Before Paying for Optimization Is the Correct Order of Operations",
+        "AI Search Visibility Audits: Tools That Score Your Presence in ChatGPT and Google AI Overviews",
+        "Free SEO Audits: The Tools That Surface Real Technical Issues Without a $500/Month Subscription",
+        "Website and Landing Page Audits: Speed, Conversion Architecture, and Structural Gaps",
+        "How to Prioritize What You Find: Turning Free Audit Output Into a 30-Day Action List"
+      ],
+      "trend": {
+        "direccion": "baja",
+        "cambioAnual": -69,
+        "nivelActual": 3
+      }
+    },
+    {
+      "title": "15 Landing Page Examples That Convert for SMBs in 2026 — Each One Annotated for Human Visitors and AI Search",
+      "slug": "15-landing-page-examples-convert-smbs-2026-each-one",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "landing page examples",
+      "intent": "informational / inspiration for marketers actively building or redesigning a landing page",
+      "rationale": "Google Autocomplete surfaces 'landing page examples' as a gap off FastStrat's 'landing page checklist' cluster — the published Checklist piece and Cost Breakdown piece complete two of the three landing page hub pillars; this Examples piece completes the cluster by targeting inspiration intent, capturing a distinct searcher who wants to see patterns applied, not explained again, with zero content overlap against existing FastStrat articles. [La demanda cae 66% interanual y está en 12/100 de su máximo: prioridad bajada.]",
+      "keywordRationale": "Someone searching 'landing page examples' has already processed the checklist logic and needs visual proof that the patterns work in practice. Most ranking results are tool-vendor showcases (Unbounce, Leadpages, Landingi) that double as product advertisements; an editorially independent gallery of annotated SMB examples — especially ones evaluated simultaneously for conversion and AI citation potential — would be meaningfully differentiated from every result currently on page one.",
+      "outline": [
+        "How We Chose These 15 Pages: Conversion Rate, AI Search Citability, and SMB Budget Realism",
+        "B2B Service Business Pages: 5 Examples That Close Without a Sales Call",
+        "E-Commerce SMB Pages: 5 Examples With Mobile-First Conversion Architecture",
+        "Local Business Pages: 5 Examples That Win on Google Maps and AI Overviews Simultaneously",
+        "The 7 Structural Patterns All 15 Pages Share — and How to Apply Each One to Your Own Page"
+      ],
+      "trend": {
+        "direccion": "baja",
+        "cambioAnual": -66,
+        "nivelActual": 12
+      }
+    },
+    {
+      "title": "11 Ad Headline Formulas That Win Google and Meta Auctions in 2026 — PPC-Tested for SMBs",
+      "slug": "11-ad-headline-formulas-win-google-meta-auctions-2026-ppc",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "headline formulas",
+      "intent": "how-to / toolkit for SMBs running paid ads who need ready-to-deploy templates",
+      "rationale": "The query 'headline formulas' sits at pos 26.9 with 100 impressions in clear striking distance; both previously proposed FastStrat pieces on headlines target organic/landing page conversion ('Headlines That Actually Convert: 12 Formulas Backed by Real SMB A/B Test Data') and GEO structure ('Landing Page Headlines That Pass AI Optimization Checks') — the paid ads channel is entirely uncovered and targets a materially different searcher who is building a Google RSA or Meta ad today, not writing a blog post.",
+      "keywordRationale": "Someone searching 'headline formulas' in a performance-marketing context needs templates that fit platform character limits, trigger algorithm-quality signals, and move a specific emotional lever — not generic copywriting theory. Existing results (Sumo, bdow.com, CopyHackers) offer organic-first lists with no paid-channel character-count guidance or AI-assisted variation workflows; an SMB-focused PPC template post fills exactly that gap.",
+      "outline": [
+        "Why Headline Formulas Work Even Better in Paid Ads Than in Organic Content — and the Algorithm Reason",
+        "5 Google RSA Headline Formulas That Score High on Ad Strength and Maximize Impression Share",
+        "3 Meta Ad Headline Formulas That Stop the Scroll Before the Creative Does",
+        "3 Cross-Platform Formulas That Perform on Both Networks — With Real CTR Benchmarks",
+        "How to Use AI to Generate 50 Headline Variations From Any Single Formula in Under 10 Minutes"
+      ],
+      "trend": {
+        "direccion": "sube",
+        "cambioAnual": 100,
+        "nivelActual": 1
+      }
+    },
+    {
+      "title": "What Should an SMB Actually Pay for an AI Marketing Platform in 2026? The Buyer's Pricing Tier Breakdown",
+      "slug": "what-should-smb-actually-pay-ai-marketing-platform-2026",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "ai marketing saas pricing per client smb 2026 percentage of ad spend",
+      "intent": "commercial investigation / BOFU buying decision for SMBs evaluating or auditing their AI marketing spend",
+      "rationale": "The query 'ai marketing saas pricing per client smb 2026 percentage of ad spend' has 169 impressions at pos 6.0 — already nearly top 10 — and while FastStrat has published two agency-side pricing articles ('Flat Fee, Percentage of Ad Spend, or Hybrid?' and 'How Small Marketing Agencies Should Bill Clients for AI Tool Costs in 2026'), neither answers from the SMB buyer's perspective, leaving the client-side 'what do I pay, to whom, for what' question entirely unaddressed.",
+      "keywordRationale": "Someone searching this long-tail query is an SMB owner or marketing director actively auditing their current AI tool spend or comparing options before signing a new contract — they want to know if their monthly outlay is competitive and what they unlock at higher budget tiers. No result currently ranking gives a true buyer's-eye breakdown by monthly budget band ($50, $200, $500+) rather than a vendor-by-vendor feature comparison, which is the actual decision frame this searcher is using.",
+      "outline": [
+        "The 3 Ways AI Marketing Platform Vendors Price in 2026: Per Seat, Per Output, Percentage of Ad Spend",
+        "What the $50–$100 Per Month Tier Actually Delivers — and Its Real Operational Limitations",
+        "The $150–$300 Per Month Sweet Spot for Growing SMBs: What Changes and What Still Requires Workarounds",
+        "When $500+ Per Month Makes Sense for a 5-Person Team — and When It Is Pure Feature Bloat",
+        "The 6 Hidden Costs SMBs Never Factor In When Evaluating AI Marketing Platform Pricing"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Social Media Marketing in Mexico in 2026: Platform Rankings, Organic Reach Data, and What Content Gets Real Engagement",
+      "slug": "social-media-marketing-mexico-2026-platform-rankings-organic",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "marketing mexico",
+      "intent": "informational / market research for brands and agencies entering or scaling in the Mexican market",
+      "rationale": "The query 'marketing mexico' sits at pos 15.2 in striking distance; the already-proposed piece 'Content Marketing for Mexican SMBs in 2026: Trust-First Formats' targets content strategy, while the proposed 'Google vs. Meta vs. TikTok Ads in Mexico: Real CPM/CPA/ROAS Benchmarks' targets paid media — organic social platform intelligence (what platform, what format, what organic reach looks like in Mexico today) is an uncovered third angle that is core to FastStrat's LATAM positioning and not served by any competitor in English.",
+      "keywordRationale": "Someone searching 'marketing mexico' is typically a brand or agency trying to build an organic presence there from scratch and wants to know which platforms matter, what organic reach looks like in 2026, and what content style wins locally. Existing top results are either too generic (global social media guides recycled with Mexico mentioned once) or too macro (country-level market reports with no actionable channel breakdown); an SMB-focused organic social playbook with Mexico-specific platform data doesn't exist in English yet.",
+      "outline": [
+        "The Mexican Social Media Landscape in 2026: Who Is on What Platform, How Often, and With What Intent",
+        "Instagram in Mexico: The Content Formats With the Highest Organic Reach and Why Reels Are Not Enough",
+        "TikTok in Mexico: Why It Outperforms Global Organic Benchmarks and How SMBs Can Capitalize Without a Creator Budget",
+        "Facebook and WhatsApp in Mexico: Why This Market Proves Community Still Beats Broadcast in 2026",
+        "The 5-Platform Posting Framework for Mexican SMBs With a Two-Person Marketing Team and a $500 Monthly Budget"
+      ],
+      "trend": {
+        "direccion": "baja",
+        "cambioAnual": -82,
+        "nivelActual": 5
+      }
+    },
+    {
+      "title": "5 AI SEO Tools That Are Actually Hurting Small Businesses in 2026 — and the Swaps That Fix It",
+      "slug": "5-ai-seo-tools-actually-hurting-small-businesses-2026-swaps",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "best ai seo tools for small businesses 2025 2026",
+      "intent": "evaluation / problem-solving for SMBs already using AI SEO tools who are not seeing the promised results",
+      "rationale": "The query appears at pos 10.3 and 9.2 in striking distance, but FastStrat has already published two positive round-ups ('Best SEO Tools for Small Businesses in 2026: Honest Reviews & Pricing' and 'The 12 Best SEO Tools for Small Businesses in 2026 (Free & Paid)') and proposed a third comparison ('AI-Native SEO Tools vs. Semrush and Ahrefs'); a contrarian piece identifying the specific failure modes — thin-content generation, keyword cannibalization, link-spam penalties — captures a high-intent skeptical searcher that every positive recommendation list systematically fails to serve.",
+      "keywordRationale": "Someone searching 'best ai seo tools for small businesses' and landing on yet another sponsored recommendation list is likely already disappointed — they tried those tools and something went wrong. A piece that names specific failure modes of popular AI SEO tools and shows exactly what to swap to earns trust through contrast, something the uniformly promotional existing content ecosystem is structurally unable to offer.",
+      "outline": [
+        "Why Not All AI SEO Tools Are Equal — and Why Some Are Actively Counterproductive for SMBs in 2026",
+        "The Thin-Content Trap: AI Tools That Publish Volume Without Building Topical Authority",
+        "The Keyword Cannibalization Problem: How Automated Clustering Can Undercut Your Own Rankings",
+        "The Link-Building AI Tools That Have Triggered Manual Actions Against SMB Sites in 2026",
+        "The 2026 SMB AI SEO Stack That Actually Works: Three Tools, Clear Roles, No Conflicts"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    }
+  ]
+}

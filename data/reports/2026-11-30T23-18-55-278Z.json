@@ -1,0 +1,112 @@
+{
+  "days": 28,
+  "totals": {
+    "clicks": 57,
+    "sessions": 1102,
+    "conversions": 0
+  },
+  "counts": {
+    "sale y no la clican": 31,
+    "entran y se van": 2,
+    "casi nadie la ve": 59,
+    "sin datos en GA4": 1
+  },
+  "recommendations": [
+    {
+      "kind": "technical-fix",
+      "target": "dev.faststrat.ai",
+      "reason": "El entorno de desarrollo está indexado en Google y duplica el contenido del dominio de producción.",
+      "cause": "Sin directiva noindex ni Disallow en robots.txt en el subdominio dev, Googlebot lo rastrea e indexa como contenido duplicado; Google debe elegir entre dos versiones del mismo contenido y puede asignar autoridad a la copia equivocada, erosionando la posición del sitio de producción.",
+      "evidence": "1 URL de entorno no-producción confirmada en Search Console: https://dev.faststrat.ai/",
+      "sourceUrl": "",
+      "suggestion": "1. Añadir en el robots.txt de dev.faststrat.ai: 'User-agent: *\\nDisallow: /'. 2. Añadir en el <head> de cada plantilla del entorno dev: <meta name=\"robots\" content=\"noindex, nofollow\">. 3. Verificar en Search Console en 2-4 semanas que dev.faststrat.ai ha desaparecido del índice.",
+      "priority": "alta"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/jasper-vs-copyai-vs-hubspot-ai-2026/",
+      "reason": "Dos URLs del mismo dominio aparecen simultáneamente en el SERP de la comparativa Jasper/Copy.ai/HubSpot y se fragmentan 3.858 impresiones.",
+      "cause": "Con dos artículos sobre la misma comparativa, Google divide el crédito de enlace entre ambos y los posiciona más bajo de lo que estaría uno solo. La búsqueda web confirma que /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/ y /jasper-vs-copyai-vs-hubspot-ai-2026/ aparecen en paralelo en el mismo SERP. Nota: una tercera URL no detectada en el hallazgo (/jasper-vs-copy-ai-vs-faststrat-comparison/, 240 impr, pos 8.1) también aparece en ese SERP; no debe redirigirse porque tiene un ángulo propio donde FastStrat gana la comparativa, pero sí necesita un título diferenciado.",
+      "evidence": "/jasper-vs-copyai-vs-hubspot-ai-2026/: 2.966 impr, pos 3.7, 1 clic. /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/: 892 impr, pos 5.8, 0 clics.",
+      "sourceUrl": "https://www.honestaiguide.com/articles/jasper-vs-copyai-2026/",
+      "suggestion": "Redirigir 301 permanente: /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/ → /jasper-vs-copyai-vs-hubspot-ai-2026/. Para /jasper-vs-copy-ai-vs-faststrat-comparison/: reescribir su title tag a 'FastStrat vs Jasper vs Copy.ai para Marketing de PYMEs (2026): ¿Cuál Convierte Más?' (71 caracteres) para diferenciarlo claramente de la URL principal y evitar que compitan por las mismas queries.",
+      "priority": "alta"
+    },
+    {
+      "kind": "rewrite-title",
+      "target": "/jasper-vs-copyai-vs-hubspot-ai-2026/",
+      "reason": "Con 2.966 impresiones a pos 3.7 y solo 1 clic, el CTR real de búsquedas humanas está por debajo de lo esperable incluso descontando las impresiones de superficies de IA.",
+      "cause": "Los competidores visibles en la SERP (honestaiguide.com, aitoolerylab.com) tienen títulos directos como 'Jasper vs Copy.ai: Which AI Writer Wins in 2026' sin especificar audiencia ni incluir un dato concreto. El título actual de FastStrat usa 'Which Marketing AI Wins in 2026?' —misma promesa sin diferenciador de audiencia ni dato tangible (precios, veredicto explícito). Ninguno de los competidores visibles especifica 'PYMEs' ni incluye precios en el título, lo que da margen para diferenciarse.",
+      "evidence": "2.966 impr, pos 3.7, 1 clic. CTR calculado sobre total: 0,03%.",
+      "sourceUrl": "https://www.honestaiguide.com/articles/jasper-vs-copyai-2026/",
+      "suggestion": "Title tag nuevo: 'Jasper vs Copy.ai vs HubSpot AI para PYMEs (2026): Veredicto Honesto + Precios' — 67 caracteres. Diferenciadores incluidos: audiencia específica (PYMEs), promesa concreta (precios) y tono diferencial (honesto). Actualizar también la meta description con la conclusión directa, por ejemplo: 'Para equipos de marketing de PYMEs: Jasper gana en contenido largo, Copy.ai en automatización de ventas, HubSpot AI solo vale si ya usas HubSpot. Precios y casos reales.'",
+      "priority": "media"
+    },
+    {
+      "kind": "rewrite-title",
+      "target": "/best-seo-tools-small-business-2026/",
+      "reason": "935 impresiones a pos 5.4 y 0 clics en un SERP donde todos los competidores visibles lideran su título con un número específico.",
+      "cause": "En la SERP de 'best seo tools small business 2026' (confirmado en búsqueda web), los resultados más fuertes son '9 Best SEO Tools for Small Businesses in 2026' (selectsoftwarereviews.com), '12 Best SEO Marketing Tools for Small Business in 2026 (Compared by Budget)' (sightivo.com) y 'The 9 Best SEO Tools for Small Business in 2026' (sorank.com). El número actúa como promesa de exhaustividad y hace que el resultado se destaque en un vistazo rápido. El título actual de FastStrat no tiene número y se lee idéntico a todos los demás.",
+      "evidence": "/best-seo-tools-small-business-2026/: 935 impr, pos 5.4, 0 clics. CTR: 0%.",
+      "sourceUrl": "https://www.selectsoftwarereviews.com/buyer-guide/best-seo-tools-for-small-businesses",
+      "suggestion": "Title tag nuevo (versión inglés): '10 Best SEO Tools for Small Businesses in 2026 (Free + Paid)' — 61 caracteres. El número 10 se diferencia de los competidores en 9 y 12; '(Free + Paid)' añade una promesa que varios competidores no tienen en el título. Versión español si el artículo es bilingüe: '10 Mejores Herramientas SEO para PYMEs en 2026 (Gratis y de Pago)' — 65 caracteres.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/how-nike-turns-storytelling-into-a-branding-superpower-optimized/",
+      "reason": "La versión original del artículo sigue indexada y divide el crédito de 913 impresiones y 13 clics entre dos URLs.",
+      "cause": "Con dos versiones del mismo artículo (original y '-optimized'), Google reparte la autoridad de enlaces entre ambas URLs, bajando la posición de la versión principal respecto a lo que tendría si toda la señal convergiera en una sola.",
+      "evidence": "/how-nike-turns-storytelling-into-a-branding-superpower-optimized/: 858 impr, pos 5.2, 11 clics. /how-nike-turns-storytelling-into-a-branding-superpower/: 55 impr, pos 9.8, 2 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirigir 301 permanente: /how-nike-turns-storytelling-into-a-branding-superpower/ → /how-nike-turns-storytelling-into-a-branding-superpower-optimized/.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/email-marketing-strategy-smb-zero-to-10k/",
+      "reason": "Dos URLs comparten consultas de 'marketing sin presupuesto para PYMEs' y reparten 203 impresiones con 0 clics; la URL secundaria está en posición 37.",
+      "cause": "/zero-dollar-marketing-strategy-bootstrapped-smb/ en pos 37.6 comparte queries del área de 'marketing de bajo coste para PYMEs' con la URL de email marketing, fragmentando autoridad sin aportar posición real (pos 37 no atrae clics).",
+      "evidence": "/email-marketing-strategy-smb-zero-to-10k/: 109 impr, pos 10.3, 0 clics. /zero-dollar-marketing-strategy-bootstrapped-smb/: 94 impr, pos 37.6, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirigir 301: /zero-dollar-marketing-strategy-bootstrapped-smb/ → /email-marketing-strategy-smb-zero-to-10k/.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/whatsapp-business-pymes-latam-guia-2026/",
+      "reason": "La página de precios de WhatsApp y la guía compiten por las mismas consultas con 92 impresiones y 0 clics entre las dos.",
+      "cause": "Ambas páginas hablan de WhatsApp Business en LATAM; Google las presenta para las mismas queries y, con la guía ya en pos 6.2, la página de precios (pos 5.9) no aporta posición adicional sino que divide autoridad entre dos páginas del mismo dominio.",
+      "evidence": "/whatsapp-business-pymes-latam-guia-2026/: 82 impr, pos 6.2, 0 clics. /whatsapp-business-pricing-latam-2026/: 10 impr, pos 5.9, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Mover el contenido de precios a una sección H2 dentro de /whatsapp-business-pymes-latam-guia-2026/ con el título '¿Cuánto cuesta WhatsApp Business API en LATAM en 2026?'. Luego redirigir 301: /whatsapp-business-pricing-latam-2026/ → /whatsapp-business-pymes-latam-guia-2026/.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/agency-vs-diy-vs-ai-marketing-smb/",
+      "reason": "Tres URLs compiten por 'agencia vs DIY vs IA para PYMEs' con 144 impresiones y 0 clics.",
+      "cause": "/marketing-agency-vs-diy-ai-tools-2026/ con solo 6 impresiones es una versión antigua del mismo artículo comparativo. /faststrat-your-ai-powered-marketing-agency/ suena a landing page de producto y está en pos 1.4, restando autoridad al artículo comparativo siendo una página de tipo diferente. No debe redirigirse a un artículo informativo porque es una landing page de captación.",
+      "evidence": "/agency-vs-diy-vs-ai-marketing-smb/: 114 impr, pos 6.4, 0 clics. /faststrat-your-ai-powered-marketing-agency/: 24 impr, pos 1.4, 0 clics. /marketing-agency-vs-diy-ai-tools-2026/: 6 impr, pos 4.8, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirigir 301: /marketing-agency-vs-diy-ai-tools-2026/ → /agency-vs-diy-vs-ai-marketing-smb/. Para /faststrat-your-ai-powered-marketing-agency/: NO redirigir (es landing page de captación); en su lugar, añadir enlace interno con texto 'Compara agencia vs DIY vs IA para PYMEs' apuntando a /agency-vs-diy-vs-ai-marketing-smb/, y verificar que tiene canonical apuntando a sí misma.",
+      "priority": "media"
+    },
+    {
+      "kind": "technical-fix",
+      "target": "/faststrat-joins-google-for-startups/",
+      "reason": "Dos URLs de la misma nota de prensa compiten sin ningún volumen real (2 impresiones totales), acumulando deuda técnica.",
+      "cause": "Con 2 impresiones entre las dos URLs el impacto actual es nulo, pero dejar URLs duplicadas indexadas aumenta la superficie de canibalización y consume presupuesto de rastreo sin retorno.",
+      "evidence": "/faststrat-google-for-startups/: 1 impr, pos 9.0, 0 clics. /faststrat-joins-google-for-startups/: 1 impr, pos 8.0, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirigir 301: /faststrat-joins-google-for-startups/ → /faststrat-google-for-startups/. Acción de 5 minutos.",
+      "priority": "baja"
+    }
+  ],
+  "limits": [
+    "Cero conversiones registradas en el periodo. Sin conversiones no se puede decir qué contenido convierte, solo qué se lee.",
+    "4 recomendación(es) descartada(s) por apuntar a rutas que no están en los datos: /best-seo-tools-for-small-businesses-in-2026-honest-reviews-p/ y otros 3 slugs truncados, /landing-page-checklist-2026-47-elements/ (URL nueva a crear), /how-to-write-headlines-that-convert/, /seo-for-small-business-2026/, /how-nike-turns-storytelling-into-a-branding-superpower-optimized/, /wp-content/uploads/2025/08/FastStrat-to-Debut-at-Colombia-Tech-Week-August-29-2025.pdf"
+  ],
+  "report": "## El panorama\n\nPeriodo: últimas 28 días. 57 clics desde búsqueda, 1.102 sesiones totales, 0 conversiones.\n\n**El volumen no es lo que parece.** De las impresiones totales del sitio en Search Console, 2.955 vienen de 321 consultas con forma de prompt —instrucciones en alemán y francés como \"quels sont les avis sur jasper, hubspot et copy.ai concernant la rédaction ia ? classe-les\"—. Esas consultas llegan desde superficies de IA donde el sistema sintetiza la respuesta sin ofrecer un enlace para clicar. El CTR de esas 2.955 impresiones es 0 y no puede ser otra cosa. Lo que queda cuando se separa: 679 consultas humanas, 4.471 impresiones, 3 clics. CTR real del 0,07%.\n\n**El tráfico de sesiones también engaña.** De las 1.043 sesiones con canal identificado, 808 (77,5%) llegan por (direct)/(none) con 3 segundos de media, y 91 vienen de aocr.org/referral con 1 segundo de media. Esos ~900 registros son ruido: visitas automatizadas que inflan el contador sin leer nada. El tráfico que realmente leyó: 109 sesiones de Google orgánico (15 s), 7 de chatgpt.com (39 s), 5 de Bing (101 s). Aproximadamente 120 usuarios que leyeron algo en 28 días.\n\nResultado real del sitio en este periodo: unos 120 lectores, 0 conversiones, 0 acciones.\n\n---\n\n## Qué está funcionando y por qué\n\nDentro de lo escaso, dos páginas destacan con claridad:\n\n**/how-nike-turns-storytelling-into-a-branding-superpower-optimized**: 858 impresiones a pos 5.2, 11 clics, 34 sesiones, 18 segundos de media. Es la única página del sitio con tiempo de permanencia significativo. El título incluye un protagonista real (Nike), implica un mecanismo concreto (\"cómo lo hace\") y genera una expectativa que el lector quiere comprobar. Los 18 segundos de media contrastan con los 0-3 s de la mayoría de las páginas y sugieren que el formato —caso real más mecanismo explicado— retiene al lector.\n\n**/free-ai-website-audit-tool**: 328 impr, pos 6.1, 5 clics, 21 ses, 8 s. Para ser una herramienta con nombre genérico en un espacio competitivo, mantiene un CTR de 1,5 %. El \"free\" en el slug y en el título actúa como filtro selectivo: quien hace clic sabe exactamente lo que va a encontrar.\n\n**Los canales de mayor calidad no son los de mayor volumen.** ChatGPT envía 7 sesiones con 39 segundos; Bing envía 5 con 101 segundos. Estos 12 usuarios leen más que los 808 de (direct) sumados. Eso dice algo sobre a quién sirve el contenido: a quien llega con contexto previo —desde un chatbot que lo referenció o desde una búsqueda más cualificada—.\n\nPatrón común en lo que funciona: hay un elemento concreto —un nombre propio, un número, una promesa que el usuario puede verificar— que permite predecir lo que se va a encontrar antes de hacer clic. Eso es lo que se puede replicar en el resto del sitio.\n\n---\n\n## Qué no está funcionando y por qué\n\n### La canibalización más urgente: tres URLs de FastStrat en el mismo SERP de Jasper\n\nEl hallazgo identifica dos URLs compitiendo por la comparación Jasper/Copy.ai/HubSpot. La búsqueda web confirma que son tres: /jasper-vs-copyai-vs-hubspot-ai-2026/ (pos 3.7, 2.966 impr), /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/ (pos 5.8, 892 impr) y además /jasper-vs-copy-ai-vs-faststrat-comparison/ (pos 8.1, 240 impr), que no estaba en el hallazgo. Esta tercera URL es diferente en su propuesta —incluye a FastStrat como competidor, no a HubSpot— y tiene valor propio como página donde FastStrat sale ganador. No debe redirigirse; debe diferenciarse con un título que no compita por las mismas queries.\n\nNota importante sobre el volumen: la mayoría de las impresiones de la URL principal (2.966 a pos 3.7) provienen de las consultas con forma de prompt en alemán y francés que suman ~180 impresiones entre las cinco consultas top. Esas nunca generan clics. El CTR bajo no se arregla solo con consolidar las URLs; pero consolidar sí concentra autoridad de enlace.\n\n### La canibalización del landing page checklist tiene un problema adicional: el número\n\nCuatro URLs compiten con 468 impresiones y 0 clics. El hallazgo lo ve como canibalización; la búsqueda web añade contexto. En la SERP de \"landing page checklist 2026\" (confirmado), todos los resultados visibles lideran con un número específico: flowninja.com \"50 Points to Convert\", instapage.com \"100-Point Audit Checklist\", scalegrowth.digital \"30-Point Audit\", web-believers.com \"17 Steps\". El número es el gancho. FastStrat tiene el slug truncado que dice \"47 elementos\" mientras la URL preferida dice \"37\". Dos números distintos para el mismo artículo. Un usuario que ve \"47\" en la SERP y llega a una página que dice \"37\" pierde la confianza antes de leer la primera línea.\n\n### Los slugs truncados dañan la credibilidad en la SERP antes del clic\n\nCuatro URLs aparecen cortadas a media palabra en Google: /best-seo-tools-for-small-businesses-in-2026-honest-reviews-p/ (262 impr, pos 5.7, 0 clics) es la más urgente porque aparece confirmada en la SERP de \"best seo tools small business 2026\", rodeada de competidores con títulos completos como \"9 Best SEO Tools for Small Businesses in 2026\" (selectsoftwarereviews.com) o \"12 Best SEO Marketing Tools for Small Business in 2026 (Compared by Budget)\" (sightivo.com). Un slug roto a media palabra es la señal visual más rápida de contenido generado automáticamente.\n\n### La agrupación de \"SEO for small business\" incluye páginas que no comparten intent\n\nEl hallazgo agrupa 8 URLs con 2.667 impresiones y recomienda consolidar hacia /seo-for-small-business-2026/. El problema: /ab-testing-small-business-when-worth-it/ y /annual-marketing-plan-small-business-2026/ son temas distintos que solo comparten \"small business\" en el slug. Redirigirlos a la URL de SEO destruiría contenido relevante para otras búsquedas. La única canibalización real en ese grupo es entre /seo-for-small-business-2026/ (1.104 impr, pos 4.7) y /best-seo-tools-small-business-2026/ (935 impr, pos 5.4): ambas podrían competir para la misma query, pero responden a intents distintos (\"cómo hacer SEO\" vs \"qué herramientas usar\"). La solución no es redirigir una a la otra; es diferenciar sus títulos para que Google entienda que no compiten.\n\n### Dos agrupaciones del hallazgo no son canibalización real\n\n- **/marketing-pymes-mexicanas-2026/ vs /marketing-pymes-argentinas-presupuesto-limitado/**: son mercados distintos (México vs Argentina). La búsqueda web confirma que el SERP de \"marketing pymes mexico 2026\" está dominado por agencias locales mexicanas con un vocabulario y un contexto muy específico. Consolidar estas dos páginas destruiría la especificidad geográfica que las hace útiles para cada mercado. No se recomiendan acciones de consolidación aquí.\n\n- **/marketing-ia-latam-tendencias-2026/ vs /whatsapp-vs-sms-marketing-latam-smbs-2026-open-rates/**: son temas distintos (tendencias de marketing con IA en LATAM vs comparación de canales de mensajería). No comparten intent real. Esta agrupación parece incorrecta y no merece acción.\n\n### dev.faststrat.ai está indexado\n\nEl entorno de desarrollo está visible en Search Console. Duplica el contenido y puede penalizar la autoridad del dominio de producción.\n\n### El embudo se corta antes del CTA, no después\n\nEl evento \"click\" se disparó 4 veces en 28 días, por 1 solo usuario, sobre 609 usuarios registrados. El evento \"scroll\" llegó a 129 usuarios (21%) y \"user_engagement\" a 157 (26%), lo que confirma que hay gente que llega y lee. No hay eventos de CTA antes de la conversión que hayan fallado: directamente no hay CTAs que se disparen. El problema está antes del clic en el botón (el contenido no ofrece un siguiente paso), no después (la app o el registro).\n\n### Las páginas de marca en posición 2.6-4.0 con 0 clics no son un problema SEO\n\n/about-us/, /get-pricing/, /resources/ y /ai-team/ tienen entre 116 y 132 impresiones a posición 2.6-4.0 con 0 clics. Esto no es anómalo: lo más probable es que sean impresiones de sitelinks bajo el resultado principal de marca, donde el clic va al dominio principal y no a la subpágina. Alternativamente, coincide con el patrón de las superficies de IA que usan el contenido sin mandar tráfico. No hay acción SEO que mejore esto. Es una decisión de negocio si se quiere estructurar el contenido de /get-pricing/ con schema.org Offer para que los LLMs citen la información de precios con más precisión.\n\n### El PDF de Colombia Tech Week tiene la dirección de consolidación al revés\n\nEl hallazgo señala el PDF (/wp-content/uploads/…/FastStrat-to-Debut-at-Colombia-Tech-Week-August-29-2025.pdf) como URL de destino. Un PDF no tiene navegación, no tiene CTA, no transmite PageRank y no puede alojar schema.org. La URL que sobrevive debe ser la HTML (/faststrat-debuts-at-colombia-tech-week-2025/), con el PDF enlazado desde ella.\n\n---\n\n## Lo que yo haría, por orden de impacto\n\n**1. Corregir dev.faststrat.ai** — 30 minutos, impacto inmediato. Robots.txt + noindex en las plantillas del entorno. Mientras esté indexado, parte del presupuesto de rastreo y autoridad del dominio se gasta en una copia del sitio que no convierte.\n\n**2. Redirigir la URL duplicada de Jasper** — 15 minutos, 892 impresiones concentradas en la URL principal. /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/ → /jasper-vs-copyai-vs-hubspot-ai-2026/ (301). No tocar /jasper-vs-copy-ai-vs-faststrat-comparison/: tiene un ángulo propio donde FastStrat gana la comparación, pero su título actual compite por las mismas queries; reescribirlo para diferenciar (ver acciones).\n\n**3. Corregir los 4 slugs truncados** — 1 hora, eliminación inmediata de señal negativa en la SERP. Prioridad en /best-seo-tools-for-small-businesses-in-2026-honest-reviews-p/ porque está confirmado en un SERP competido con 262 impresiones y 0 clics.\n\n**4. Consolidar el landing page checklist** — 2 horas. Elegir un número (47), crear URL canónica limpia, redirigir las cuatro versiones y unificar el número en el H1 y el cuerpo del artículo. Es la acción que corrige el problema de credibilidad visible en la SERP antes del problema de canibalización.\n\n**5. Añadir CTAs a las tres páginas de mayor tráfico** — 2 horas, única palanca que puede mover conversiones esta semana. Con 157 usuarios enganchados y 0 clics en botones en 28 días, el contenido retiene pero no convierte. La herramienta /free-ai-website-audit-tool/ es el destino natural para los artículos de SEO y marketing; /get-pricing/ para los artículos de caso de estudio y comparativas.\n\n**6. Reescribir títulos de las dos páginas con más impresiones no convertidas** — 1 hora total. /jasper-vs-copyai-vs-hubspot-ai-2026/ necesita un diferenciador de audiencia y una promesa concreta que los competidores no tienen. /best-seo-tools-small-business-2026/ necesita liderar con un número: todos los competidores visibles en ese SERP lo hacen.\n\n**7. Redirigir los duplicados restantes de baja fricción** — Nike, email/zero-dollar, WhatsApp pricing y Google for Startups. Total ~45 minutos. Cada uno concentra impresiones fragmentadas sin coste de escritura.",
+  "generadoEn": "2026-11-30T23:18:55.278Z"
+}
