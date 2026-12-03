@@ -1,0 +1,193 @@
+{
+  "weekOf": "2026-12-03",
+  "generatedAt": "2026-12-03T17:41:16.728Z",
+  "source": "auto-weekly",
+  "summary": "Ten fresh-angle ideas built around four underexploited GSC signals (weekly AI recap, A/B testing ROI, brand partnerships, faceless branding), competitor content gaps in B2B tooling and pricing, and two December 2026 search shifts — Google Search Console adding AI Overview click data and the growing 'AI slop' quality backlash.",
+  "research": {
+    "competitors": [
+      "Writesonic is publishing 2+ articles/day on AI Search Optimization and GEO visibility tools — most recent: 'Google Search Console Now Shows AI Overview and AI Mode Clicks' on Dec 2, 2026. They dominate the vocabulary space but write for teams with a dedicated SEO staff, leaving a practical gap for the SMB operator who needs a 30-minute-a-week workflow instead of a full audit process.",
+      "HubSpot published 'How to improve brand visibility in AI search: 8 data-backed content changes' on Dec 3, 2026 — their AI search content is authoritative but framed for mid-market content teams with editors and designers. No coverage of one-person SMB setups or the new GSC AI-click columns, which creates an exploitable recency gap.",
+      "Copy.ai has pivoted its blog toward GTM platform positioning ('AI Sales and Marketing Automation', 'AI Slop: Avoiding Low-Quality AI Content', Nov 2026) but its own pricing page is deliberately vague and no third-party 'what do you actually pay per month by use case' breakdown exists — a gap the GSC signal 'copy.ai pricing plans cost per month free tier' (pos 6.2) directly confirms.",
+      "Jasper's blog is dominated by enterprise AI maturity research ('AI Maturity Is the Strongest Predictor of Impact in 2026') and product-update announcements, almost entirely ignoring B2B-specific prompting and the SMB cost-per-seat math that our GSC signals show real commercial intent for — the SMB layer of that conversation is wide open."
+    ],
+    "trends": [
+      "Google Search Console added native AI Overview and AI Mode click tracking in December 2026 — SMBs now have a first-party way to measure GEO visibility without a paid platform, creating urgent 'how do I read this new dashboard?' demand that no SMB-focused guide has yet answered.",
+      "Agentic marketing systems crossed the mainstream threshold: 45% of marketing teams run at least one agentic AI system in 2026 (up from 15% in 2024), with autonomous weekly reporting and campaign recaps replacing manual analyst work at lean SMB teams — the 'can AI do my recap?' query is a symptom of this shift hitting the mass market.",
+      "The 'AI slop' backlash is shaping content strategy in late 2026: brands that mass-produced generic AI content in 2024–2025 are seeing measurable engagement drops, and the differentiation premium now belongs to teams with structured brand voice governance and content built for AI citation rather than keyword density.",
+      "Faceless personal brands powered by AI tools have produced documented $18k–$55k/year revenue cases in 2026, collapsing the barrier to entry for SMB founders who have expertise but no on-camera budget — the query 'faceless personal brand case studies success stories 2026' (pos 6.8) signals early mainstream curiosity reaching the SMB layer.",
+      "Brand co-marketing is resurging as a low-CAC alternative to paid ads: Deloitte's 2026 report shows 73% of consumer-products companies increased commercial collaboration, with partner-acquired customers delivering 18% higher LTV — directly relevant to SMBs where rising Meta/Google CPMs are eroding paid ROI and the GSC signals show zero competing content at our domain."
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Can AI Write Your Weekly Marketing Performance Recap? We Tested 6 Workflows — Here's What Actually Saves Time",
+      "slug": "can-ai-write-your-weekly-marketing-performance-recap-we",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "ai marketing performance recap",
+      "intent": "Informational / tool validation — a time-pressed marketer or SMB owner wants to automate a recurring reporting task and needs proof it works before committing",
+      "rationale": "Unlike 'Why 59% of SMBs Can't Prove Their AI Marketing ROI in 2026' (which addresses strategic measurement gaps at the CFO level), this piece targets the operational weekly routine: feeding GA4, Meta Ads, and email data into an AI and getting a human-readable recap that replaces a manual Monday-morning task — the GSC signal (pos 6.1, 115 impr) confirms this operational question is the actual live demand.",
+      "keywordRationale": "Someone typing 'can ai write up my weekly marketing performance recap' is a time-pressed marketer doing this task manually every Monday morning and wondering whether AI can take it off their plate — the 'can' framing signals they haven't tried yet, not that they failed. The pages ranking today are generic AI productivity listicles; none walk through an actual step-by-step workflow with real tool outputs and time-to-setup figures, which is exactly the gap a workflow-tested piece from our stack fills.",
+      "outline": [
+        "Why the Weekly Recap Is the Most Time-Wasted Hour in SMB Marketing",
+        "The 3 Data Sources You Must Connect Before AI Can Write a Useful Recap",
+        "6 Workflow Configurations We Tested (GA4 + Claude, Sheets + GPT, Native HubSpot Reports, and More)",
+        "Side-by-Side Output Quality: What AI Gets Right Every Time and What It Consistently Gets Wrong",
+        "The 15-Minute Monday Morning Setup That Makes This Actually Work Every Week"
+      ]
+    },
+    {
+      "title": "Is A/B Testing Worth the Effort for a Small Business in 2026? The Honest Traffic-Threshold Guide",
+      "slug": "b-testing-worth-effort-small-business-2026-honest-traffic",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "is a/b testing worth it for small business",
+      "intent": "Decisional — a small business owner on the fence about investing time in CRO testing wants a clear, situation-specific verdict, not a generic endorsement",
+      "rationale": "No existing FastStrat article covers A/B testing or CRO at all; this GSC signal ('is a/b testing worth the effort for a small business', pos 3.3, 74 impr) is sitting at almost position 3 completely unexploited — the query has an unmistakable decisional intent (yes/no wanted) that the generic CRO tool roundups dominating the SERP today do not satisfy.",
+      "keywordRationale": "The person searching 'is a/b testing worth the effort for a small business' already knows what A/B testing is — they want someone to tell them whether their specific situation (low traffic, no CRO team, limited time) makes it viable right now. Current top results are either tool vendor pages arguing 'yes always' or academic CRO guides that never give a traffic minimum; we can win this query by naming the threshold (1,000–2,000 monthly conversions) and offering a concrete AI-era workaround for businesses below it.",
+      "outline": [
+        "The Core Problem: Why Traditional A/B Testing Advice Fails Small Businesses",
+        "The Traffic Minimum: What 1,000 Monthly Conversions Actually Looks Like for a Local Business",
+        "What AI A/B Testing Tools Change (and What They Still Don't) for Low-Traffic Sites",
+        "If You're Below the Threshold: The 3 Higher-ROI Conversion Moves to Do First",
+        "When You Hit the Threshold: A Simple 90-Day Testing Roadmap Any SMB Can Execute"
+      ]
+    },
+    {
+      "title": "Brand Partnerships for Small Businesses: 7 Case Studies With Real Revenue Numbers and How to Replicate Each One",
+      "slug": "brand-partnerships-small-businesses-7-case-studies-real",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "brand collaboration case studies small business",
+      "intent": "Informational / inspirational — a small business owner looking for concrete proof that brand co-marketing works at their scale and a template to follow",
+      "rationale": "The GSC signals 'brand collaboration case studies' (pos 66, 67 impr) and 'brand partnership case study' (pos 66, 60 impr) have zero FastStrat coverage and sit deep in the index — a wide-open traffic gap where the competing pages (Shopify, Tapfiliate, queue-it.com) showcase Nike-Apple and Spotify-Uber partnerships that are operationally irrelevant to a business under $1M in revenue.",
+      "keywordRationale": "Someone searching 'brand collaboration case studies' is building a business case to bring to a potential partner — they want dollar figures and a replicable model, not branding theory. The pages ranking today use large-brand examples that an SMB operator cannot map to their own situation; we win by curating partnerships at the $10k–$500k revenue range paired with the AI tools (joint content calendars, co-branded landing pages) that make execution feasible for a two-person team.",
+      "outline": [
+        "Why Co-Marketing Is the Highest-ROI Channel Most Small Businesses Ignore in 2026",
+        "7 Small-Business Brand Partnership Case Studies: Revenue Impact, Setup Cost, and Time Investment",
+        "The 3 Partnership Structures That Scale to SMB Reality (Joint Content, Co-Offers, Audience Swaps)",
+        "How to Find the Right Partner: The Audience-Overlap Formula for Businesses Without a BD Team",
+        "The AI-Assisted Co-Marketing Launch Checklist: From First Outreach Email to Campaign Live"
+      ]
+    },
+    {
+      "title": "Copy.ai vs. Jasper for B2B Marketing in 2026: Which Platform Actually Fits a Lean Sales-Led Team?",
+      "slug": "copy-ai-vs-jasper-b2b-marketing-2026-which-platform-actually",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "copy.ai vs jasper b2b marketing 2026",
+      "intent": "Commercial investigation — a B2B marketing manager evaluating tools for sales enablement content, outbound copy sequences, and pipeline-stage messaging",
+      "rationale": "The published 'HubSpot Breeze vs Jasper AI vs Copy.ai in 2026' compares all three tools for general SMB use; this piece sharpens the lens exclusively to B2B (sales sequences, case study generation, LinkedIn content, deal-stage messaging, battle cards) — a structurally different evaluation from a 3-way SMB roundup, anchored to a live GSC signal ('copy.ai vs jasper for b2b', pos 12.1, 55 impr).",
+      "keywordRationale": "A B2B marketer searching 'copy.ai vs jasper for b2b' runs a sales-led motion and needs to know which tool handles account-based copy, CRM-connected sequences, and persona-specific messaging — not which one writes better blog posts. The ranking results today are generic feature comparison tables that don't segment by sales motion at all, which makes our B2B-specific use-case testing a clear differentiation.",
+      "outline": [
+        "Why the Generic SMB AI Writing Tool Comparison Breaks Down for B2B Sales-Led Teams",
+        "Copy.ai GTM Workflows for B2B: What It Actually Does Well vs. What the Marketing Claims Overstate",
+        "Jasper Brand Studio for B2B: Where the Enterprise Features Justify the Price (and Where They Don't)",
+        "Head-to-Head Across 5 Core B2B Use Cases: Outbound Sequences, Case Studies, LinkedIn, Battle Cards, and Account Pages",
+        "The Verdict: Which Tool Wins by Team Size, Sales Motion, and Monthly Content Volume"
+      ]
+    },
+    {
+      "title": "How to Build a Faceless Personal Brand With AI in 2026: 5 Real Creators, Their Revenue, and the Exact Stack They Use",
+      "slug": "how-build-faceless-personal-brand-ai-2026-5-real-creators",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "faceless personal brand ai 2026",
+      "intent": "Informational / aspirational — a founder or expert who wants to build an audience or revenue channel without on-camera exposure and needs a verified, replicable model",
+      "rationale": "This topic does not appear anywhere in FastStrat's published or proposed catalog; the GSC signal 'faceless personal brand case studies success stories 2026' (pos 6.8, 20 impr) is early-stage demand with almost no authoritative competition, and documented $18k–$55k/year revenue cases give us concrete data to anchor a case-study format that existing content (scattered Substack posts, YouTube course funnels) has not assembled into a single guide.",
+      "keywordRationale": "Someone searching 'faceless personal brand case studies success stories 2026' is past the 'is this possible?' question — they want verified income proof and a replicable system they can apply this week. Current results surface Medium posts and YouTube videos that lead to paid courses without showing the numbers; we outrank them with a free, data-rich breakdown of tools, revenue model, platform choice, and hours-per-week per creator archetype.",
+      "outline": [
+        "Why Faceless Branding Works Better With AI in 2026 Than It Did in 2023",
+        "5 Faceless Creator Case Studies: Revenue, Platform, Tools Used, and Hours Per Week",
+        "The 4 Faceless Brand Archetypes (Newsletter, Podcast, YouTube, Social) and Which Fits Each Skill Type",
+        "The AI Stack That Makes Faceless Content Sustainable on 5 Hours a Week",
+        "How to Launch Your First Faceless Asset in 30 Days: A Week-by-Week Plan"
+      ]
+    },
+    {
+      "title": "How to Read Your New AI Overview Data in Google Search Console: The SMB Visibility Checklist for December 2026",
+      "slug": "how-read-your-new-ai-overview-data-google-search-console-smb",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "google search console ai overview clicks small business",
+      "intent": "How-to / urgent — an SMB owner or in-house marketer who just saw the new AI Mode and AI Overview click columns in GSC and does not know how to interpret or act on them",
+      "rationale": "No FastStrat article covers Google Search Console's new AI Overview click tracking (rolled out December 2026) — our published 'GA4 Setup for Small Businesses in 2026' and 'Best SEO Tools for Small Businesses in 2026' are both pre-feature-launch and do not address AI-specific click attribution, making this a pure recency gap rather than a topic overlap.",
+      "keywordRationale": "Someone searching how to use the new GSC AI Overview data is in an urgent 'I see something new in my dashboard' moment — they want a practical interpretation guide with benchmarks, not a philosophical GEO piece. Writesonic published on this December 2, 2026, but from an enterprise SEO agency angle; we win the SMB layer by anchoring the guide to a small-business benchmark (what a 'good' AI Overview CTR looks like for a local vs. a national SMB) and a 15-minute weekly review routine that fits a one-person operation.",
+      "outline": [
+        "What Google Added to Search Console in December 2026 and Why It Changes Your Reporting Baseline",
+        "How to Find and Read the AI Overview and AI Mode Click Columns in Your GSC Dashboard",
+        "What 'Good' AI Overview Visibility Looks Like for an SMB (Benchmarks by Business Type and Niche)",
+        "5 Concrete Actions to Take When Your AI Overview Clicks Are Near Zero",
+        "Building a 15-Minute Weekly AI Visibility Review Into Your Existing GSC Routine"
+      ]
+    },
+    {
+      "title": "Copy.ai Pricing in 2026: Every Plan, Real Monthly Cost, and Whether the Free Tier Is Actually Useful for SMBs",
+      "slug": "copy-ai-pricing-2026-every-plan-real-monthly-cost-whether",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "copy.ai pricing plans 2026",
+      "intent": "Commercial — a marketer or small agency evaluating Copy.ai is trying to understand the true monthly cost per use case before committing to a paid plan",
+      "rationale": "Our written comparison pieces ('HubSpot Breeze vs Jasper AI vs Copy.ai' and the proposed 'Copy.ai GTM Workflows vs. Jasper Brand Studio') evaluate features and agentic workflows; this is a buyer-funnel pricing piece that answers the pure cost question the GSC signal confirms as a live query ('copy.ai pricing 2024 2025 plans cost per month free tier', pos 6.2, 20 impr) — complementary to the comparison articles, not duplicative.",
+      "keywordRationale": "Someone searching 'copy.ai pricing plans cost per month free tier' is at the bottom of the buying funnel — they already know what Copy.ai is and want the exact number before signing up or switching. The Copy.ai pricing page itself ranks but is designed to convert, not to honestly compare; a neutral third-party breakdown with per-use-case math (how many blog posts, sequences, and campaigns a $49/month plan actually produces in a real SMB workflow) answers the follow-up question the pricing page deliberately avoids.",
+      "outline": [
+        "Copy.ai's 2026 Pricing Tiers: Free, Starter, Advanced, and Enterprise — The Real Numbers",
+        "What You Actually Get in the Free Tier (Tested: Workflow Runs Per Day, Templates, Credit Limits)",
+        "Cost Per Use Case: Blog Posts, Email Sequences, Ad Copy, and LinkedIn Content at Each Plan",
+        "Copy.ai vs. Comparable Tools at the Same Price Point (Jasper, Writesonic, Notion AI)",
+        "Who Should Choose Which Plan: Our Recommendation by Team Size and Monthly Content Volume"
+      ]
+    },
+    {
+      "title": "Does Prompting Actually Matter for B2B AI Marketing? We Ran 150 Tests Across 5 Use Cases — Here's the Proof",
+      "slug": "does-prompting-actually-matter-b2b-ai-marketing-we-ran-150",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "does ai prompting matter b2b marketing 2026",
+      "intent": "Skeptic validation — a B2B marketer who has tried AI tools and gotten mediocre output wants empirical evidence on whether prompt quality explains the gap before investing time in prompt engineering",
+      "rationale": "The published 'Prompt Engineering for Marketers: The Blueprint for SEO & Content' and the proposed 'Prompt Engineering for Agentic Marketing Systems in 2026' both teach prompting as a technique to adopt; this piece answers a prior question ('does it even matter?') specifically for B2B contexts — the GSC signal 'does prompting matter for ai b2b marketing' (pos 17, 41 impr) documents real skeptics who are not yet convinced and are not being served by how-to guides.",
+      "keywordRationale": "The person searching 'does prompting matter for ai b2b marketing' already tried AI and got mediocre output — they want test-based evidence (or an honest debunking) before spending time on a skill they are not sure will pay off in a B2B context. No current top result provides A/B-style prompt testing data for B2B use cases; they all advocate for prompt engineering without showing delta metrics, which is exactly the evidence gap our test-driven format fills.",
+      "outline": [
+        "The Skeptic's Argument: Why Many B2B Teams Are Right to Question Prompt Engineering Hype",
+        "The 150-Test Methodology: 5 B2B Use Cases, 3 Prompt Quality Levels, Identical Underlying Models",
+        "Results by Use Case: Cold Outreach, Case Study Drafts, LinkedIn Posts, Battle Cards, and RFP Responses",
+        "Where Prompting Has Zero Measurable Impact (And What to Optimize Instead in Those Cases)",
+        "The 20% of Prompt Engineering That Produces 80% of the B2B Uplift: The Minimum Viable Prompt Framework"
+      ]
+    },
+    {
+      "title": "AI Slop vs. Brand-Owned Content: How to Tell the Difference — and Why It's Tanking Some SMBs' Engagement in 2026",
+      "slug": "ai-slop-vs-brand-owned-content-how-tell-difference-why-s",
+      "lang": "en",
+      "priority": "baja",
+      "primaryKeyword": "ai content quality smb marketing 2026",
+      "intent": "Awareness / problem diagnosis — an SMB owner or marketer whose AI-generated content is underperforming wants to understand the root cause before changing their entire content strategy",
+      "rationale": "No FastStrat article addresses the 'AI slop' quality problem that Copy.ai itself published about in November 2026 — our existing content teaches how to use AI tools effectively, but not how to audit whether your current AI content output is actively harming brand trust and engagement, which is the logical next problem for teams already 12+ months into an AI content workflow.",
+      "keywordRationale": "Someone searching around AI content quality decline is likely experiencing a measurable engagement drop and suspects their AI-first content is the cause — they need a diagnostic framework with concrete signals, not more tool recommendations. The pages ranking today are either vendor posts (self-servingly defining quality by their own outputs) or academic pieces on AI detection; a practical SMB-scale 10-point quality audit with before-and-after examples fills the diagnostic gap no competitor has built yet.",
+      "outline": [
+        "The AI Content Engagement Drop: What the 2026 Data Actually Shows for Small Businesses",
+        "9 Structural Signals That Identify AI Slop in Your Own Content (Even When It Passes Grammar Checks)",
+        "Why AI Slop Specifically Hurts B2B and Service-Based SMBs More Than E-Commerce",
+        "The 3-Layer Editing Process That Turns Generic AI Output Into Brand-Owned Content",
+        "The 10-Point AI Content Quality Audit You Can Run on Your Last 10 Published Pieces Today"
+      ]
+    },
+    {
+      "title": "What Your SMB's AI Marketing Maturity Score Says About Your ROI — and the 4-Stage Roadmap to Stop Leaving Money on the Table",
+      "slug": "what-your-smb-s-ai-marketing-maturity-score-says-about-your",
+      "lang": "en",
+      "priority": "baja",
+      "primaryKeyword": "ai marketing maturity small business 2026",
+      "intent": "Diagnostic / strategic — an SMB owner or marketing manager who already uses AI tools wants to benchmark where they are versus peers and get a prioritized action plan rather than more tool recommendations",
+      "rationale": "No FastStrat article covers AI maturity as an assessment framework; Jasper published 'AI Maturity Is the Strongest Predictor of Impact in 2026' for enterprise audiences with 100-person marketing organizations, and the gap is translating that framework into a practical self-assessment and roadmap for businesses with 1–10-person marketing functions — a different scope, format, and audience from anything in our catalog.",
+      "keywordRationale": "Someone searching 'ai marketing maturity small business' is not a beginner looking for tool recommendations — they are an already-using-AI operator who senses they are not extracting full value and wants a structured self-diagnosis. Current results are enterprise AI maturity models from McKinsey and Gartner built for organizations with dedicated AI governance teams; we rank by building a lightweight 15-question scorecard sized for the SMB reality with stage-specific action items, not abstract capability dimensions.",
+      "outline": [
+        "Why AI Maturity Predicts Marketing ROI More Than Budget or Team Size in 2026",
+        "The 4 Stages of SMB AI Marketing Maturity (With Real Observable Signals for Each Stage)",
+        "The 15-Question Self-Assessment: Where Does Your Business Actually Stand Right Now?",
+        "Stage-by-Stage Action Plan: The Single Highest-ROI Move at Each Maturity Level",
+        "The Metrics That Prove You Have Moved Up a Stage (Not Just Adopted More Tools)"
+      ]
+    }
+  ]
+}
