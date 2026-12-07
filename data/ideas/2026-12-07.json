@@ -1,0 +1,162 @@
+{
+  "weekOf": "2026-12-07",
+  "generatedAt": "2026-12-07T23:34:35.830Z",
+  "source": "auto-weekly",
+  "summary": "Tanda enfocada en 4 oportunidades de alta intención aún sin cubrir (ICP, brand safety operacional, Claude vs ChatGPT para B2B, retención con IA) más 6 ángulos diferenciados de temas adyacentes a lo ya publicado y propuesto. (3 idea(s) descartada(s): 3 por repetir algo ya propuesto o escrito, 0 por pisarse con otro título.)",
+  "research": {
+    "competitors": [
+      "HubSpot dominates 'ideal customer profile template' searches with its Make My Persona utility page — no major competitor has published a long-form 'build an ICP with AI' framework guide, leaving a clear informational gap FastStrat can own.",
+      "Multiple mid-tier sites (aibuzz.blog, apexbusinesstech.com, five.reviews) are ranking for 'Jasper vs Copy.ai vs Writesonic' three-way comparisons with shallow feature lists and no SMB workflow testing — the Writesonic vs Copy.ai head-to-head specifically is undercovered by trusted voices after Jasper's enterprise pivot.",
+      "Ahrefs and Improvado are publishing data-backed '2026 AI marketing trends' roundups targeting marketers broadly — neither addresses the agentic AI workflow implementation gap for 1-3 person SMB teams at a tactical, hands-on level.",
+      "No major competitor blog (Jasper, Copy.ai, HubSpot, Writesonic) is publishing operational brand safety guardrail content for SMB AI marketing teams — the topic is currently owned by generic marketing blogs and cybersecurity-adjacent sites with no SMB-specific depth."
+    ],
+    "trends": [
+      "Agentic AI is the dominant SMB automation story of late 2026 — autonomous multi-step marketing agents for content, SEO, email, and reporting are replacing single-task AI tools, with 'agentic ai' reaching 111K monthly searches up 37% YoY; SMBs are now automating full campaign workflows, not just individual copywriting tasks.",
+      "GEO/AEO (Generative Engine Optimization / Answer Engine Optimization) is now tracked as a parallel discipline to traditional SEO — getting cited by ChatGPT, Perplexity, and Google AI Overviews requires structured data, FAQ-formatted content, and evidence-dense writing styles that differ significantly from classic blog SEO.",
+      "AI hallucination liability is maturing from a 'be careful' warning into a formal operational risk — SMB marketing teams self-report 10–30% factual error rates in published AI content, driving serious demand for review workflows, fact-checking checklists, and content guardrail tools.",
+      "Writesonic's 2026 repositioning as a full GEO platform (not just an AI writer at $49–$249/month) has reshuffled the SMB tool evaluation landscape — brands that chose it for content volume are now re-evaluating whether its GEO-first feature set matches their actual workflow needs versus Copy.ai's automation-first approach.",
+      "B2B case study content is experiencing an AI-assisted revival in 2026 — as generic AI-generated thought leadership saturates top-of-funnel, evidence-based case studies with specific numbers and named outcomes are becoming the highest-trust content format for bottom-of-funnel conversion, and their structured format also makes them strong candidates for AI search citations."
+    ]
+  },
+  "ideas": [
+    {
+      "title": "How to Build an Ideal Customer Profile With AI in 2026: The 9-Field Framework That Your Marketing Agents Can Actually Execute",
+      "slug": "how-build-ideal-customer-profile-ai-2026-9-field-framework",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "ideal customer profile template",
+      "intent": "informational with high commercial lean — B2B marketer or SMB owner wants a ready-to-use template to sharpen targeting across paid, email, and outbound",
+      "rationale": "No FastStrat article or proposal has ever entered the ICP/buyer-persona category, yet 'ideal customer profile template' (79 impr, pos 32.8) and 'ideal customer profile' (74 impr, pos 55.5) represent the highest-intent B2B search cluster currently untouched — this is a first-mover piece in a space where HubSpot's only asset is a form tool, not a framework.",
+      "keywordRationale": "Someone searching 'ideal customer profile template' is not asking what an ICP is — they already know, and they want a fillable, actionable artifact they can use today to align their team and their AI tools. The top results are either a HubSpot utility page with no depth or generic startup worksheets that predate AI-powered targeting, leaving a clear gap for a comprehensive guide that explains not just the fields but how each one maps to agent-executable marketing logic.",
+      "outline": [
+        "Why Most SMB ICPs Are Too Vague to Be Useful — and How AI Fixes That in Hours",
+        "The 9 Fields Your ICP Template Must Include for AI Marketing Agents to Execute On",
+        "How to Feed Your CRM and Win/Loss Data to an AI and Get a First-Draft ICP in Under 2 Hours",
+        "Validating Your ICP: The 5-Question Interview Framework to Run With Your 10 Best Customers",
+        "Turning Your ICP Into Targeting Logic Across Google Ads, LinkedIn, and Email Sequences"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "The SMB Brand Safety Playbook for AI-Generated Content: A 5-Layer Review System That Keeps Hallucinations From Going Live",
+      "slug": "smb-brand-safety-playbook-ai-generated-content-5-layer",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "brand safety ai hallucination",
+      "intent": "operational/problem-solving — SMB marketing manager or small agency that has started publishing AI content and is now worried about invented stats, fabricated quotes, or false claims getting past their review process",
+      "rationale": "Both 'brand safety ai hallucination' (pos 18.3, +100% YoY) and 'ai hallucination in marketing' (pos 19.9, +100% YoY) are rising striking-distance queries with no major competitor owning the operational angle — this piece is differentiated from any 'mistakes to avoid' article by focusing on the guardrails system design, not the taxonomy of errors, which is what a marketing manager actually needs to implement.",
+      "keywordRationale": "Someone searching 'brand safety ai hallucination' has already accepted that AI content is part of their workflow — they are not asking whether to use AI, they are asking how to prevent a reputational error from reaching their audience. Existing results split between generic 'AI is risky' think-pieces and enterprise-scale brand safety platforms that have nothing actionable for a 2-person SMB team, leaving the practical middle ground completely open.",
+      "outline": [
+        "Why AI Hallucinations Hit Harder at SMBs Than at Enterprise Brands (No Legal Team, No PR Buffer)",
+        "The 5 Types of Hallucination Most Likely to Appear in SMB Marketing Content — With Real Examples",
+        "Building Your 5-Layer Review System: From AI Draft to Approved Publish Without Slowing Down Output",
+        "The Brand Safety Pre-Publish Checklist: 22 Questions to Run Before Any AI-Generated Asset Goes Live",
+        "Tools and Automations That Flag Potential Hallucinations Before the Human Review Step"
+      ]
+    },
+    {
+      "title": "The Solo SMB Marketer's Agentic AI Stack in 2026: How to Run a Full Marketing Operation Alone — With the Right Agent Workflow",
+      "slug": "solo-smb-marketer-s-agentic-ai-stack-2026-how-run-full",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "agentic ai marketing automation small business 2026",
+      "intent": "informational/aspirational — one- or two-person marketing team overwhelmed by workload who wants a concrete, implementable map of which agents to build first and how to connect them",
+      "rationale": "The previously proposed piece 'How to Rebuild Your SMB Marketing Team for the Multi-Agent AI Era in 2026' is a strategic org-design article about roles and responsibilities; this piece is a tactical implementation guide for the solo operator who cannot rebuild a team because there is no team — a fundamentally different reader, use case, and content structure.",
+      "keywordRationale": "Someone searching 'agentic ai marketing automation small business 2026' has moved past asking whether AI can help and is now asking which specific agents to build and in what order — they want a stack recommendation, not a strategy deck. The search is currently returning trend articles and vendor landing pages but no hands-on 'here is your month-one build plan' guide written for a marketer with no engineering background.",
+      "outline": [
+        "What 'Agentic AI' Actually Means for a 1–3 Person Team in 2026 (No Code, No Engineering Required)",
+        "The 5 Marketing Agents Worth Building First: Content, SEO, Email, Reporting, and Social Scheduling",
+        "Connecting the Agents: How to Build a Workflow That Runs From Brief to Published Without Manual Handoffs",
+        "What Still Requires a Human in an Agentic Setup — and Why That List Is Shorter Than You Think",
+        "Month 1 Roadmap: How to Migrate From Tool-Switching Chaos to an Agent-First Marketing Stack in 30 Days"
+      ]
+    },
+    {
+      "title": "Writesonic vs. Copy.ai for SMBs in 2026: Which AI Platform Delivers More Workflow Without the Enterprise Price Tag?",
+      "slug": "writesonic-vs-copy-ai-smbs-2026-which-ai-platform-delivers",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "writesonic vs copy.ai smb 2026",
+      "intent": "comparative/transactional — SMB or small agency that has ruled out Jasper as too enterprise and is now deciding between the two most prominent mid-market alternatives for content and automation",
+      "rationale": "FastStrat has published 'HubSpot Breeze vs Jasper AI vs Copy.ai' and proposed 'Copy.ai vs Jasper for B2B' — neither comparison addresses the Writesonic vs Copy.ai head-to-head, which became the most commercially relevant pairing in late 2026 after Jasper's enterprise pivot pushed budget-conscious SMBs to evaluate these two platforms directly against each other.",
+      "keywordRationale": "Someone searching 'writesonic vs copy.ai smb 2026' has already eliminated Jasper from their consideration set and wants a direct, honest comparison of the two platforms that compete most directly for the same mid-market buyer in 2026. Existing results are mostly three-way reviews (Jasper included) or superficial feature tables — there is no SMB-focused, workflow-tested head-to-head specifically for these two tools published by a credible marketing authority.",
+      "outline": [
+        "Why This Comparison Matters More Than Ever: Jasper Went Enterprise, Writesonic Went GEO, Copy.ai Went Automation",
+        "Pricing Breakdown: What You Actually Get at the $49, $99, and $249 Tiers for Each Platform in 2026",
+        "Workflow Depth: Which Platform Handles the Full Content Lifecycle Without Manual Bridges?",
+        "GEO and AI Search Optimization: Writesonic's Big Bet vs. Copy.ai's Automation-First Approach — Which Matters More for SMBs?",
+        "The Verdict by Use Case: Content-Heavy SMBs vs. Sales-Led Teams vs. Lean Agencies Under $500/Month"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Beyond Nike: 5 Brand Storytelling Frameworks Any SMB Can Copy — With AI Tools to Execute Each One in 2026",
+      "slug": "beyond-nike-5-brand-storytelling-frameworks-any-smb-can-copy",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "brand storytelling framework small business",
+      "intent": "informational with high practical intent — SMB owner or marketer who has read about Nike-level storytelling and wants to know how a company with 5–50 employees applies the same principles without a creative agency",
+      "rationale": "FastStrat has published 'How Nike Turns Storytelling Into A Branding Superpower,' which explains Nike's formula; this piece is explicitly differentiated by extracting 5 different storytelling archetypes from multiple brands (Patagonia, Dove, HubSpot, Glossier, a LATAM case) and showing the AI tools and prompts that let any SMB execute each one — the GSC query 'nike storytelling' is rising +100% YoY and the existing article does not capture searchers who want an actionable SMB framework, only those studying Nike specifically.",
+      "keywordRationale": "Someone searching 'nike storytelling' in 2026 is often not researching Nike as a business — they are using Nike as a shorthand for 'best-in-class brand storytelling' and want to understand the underlying principle they can steal for their own brand. The gap is that all current top results explain Nike but none translate the formula into a step-by-step execution path for a resource-constrained SMB using AI tools.",
+      "outline": [
+        "Why One Case Study Is Not a Strategy: The 5 Storytelling Archetypes Used by Top-Performing Brands (at Every Budget)",
+        "The Origin Story Framework (Patagonia Model): How to Make Your 'Why' a Repeatable Content Engine With AI",
+        "The Customer-as-Hero Framework (Dove Model): Turning Client Testimonials Into Shareable Narrative Content",
+        "The Category Creation Framework (HubSpot Model): How to Own a Niche With Consistent Point-of-View Content",
+        "AI Tools and Prompts to Script, Write, and Repurpose Each Framework Across Channels in Under 2 Hours"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "How to Stack AI SEO Tools for Full-Funnel Coverage in 2026: The 3-Layer System That Covers Research, On-Page, and Link Building for SMBs",
+      "slug": "how-stack-ai-seo-tools-full-funnel-coverage-2026-3-layer",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "ai seo workflow small business 2026",
+      "intent": "informational/practical — SMB marketer who owns multiple SEO tools but cannot figure out how to integrate them into a consistent weekly workflow that produces measurable ranking improvements",
+      "rationale": "FastStrat has published two tool-directory articles ('Best SEO Tools for Small Businesses in 2026' and 'The 12 Best SEO Tools') and proposed a warning piece ('5 AI SEO Tools That Are Actually Hurting Small Businesses') — none of these tell the reader HOW to build a connected workflow; this piece takes the step after the tool list and answers the most common follow-up question from readers who bought the tools and still can't get results.",
+      "keywordRationale": "Someone searching 'ai seo workflow small business 2026' has already read the tool reviews — they own Semrush or Ahrefs and maybe one AI writing tool, and they still have no structured process for combining them into a weekly routine. The current top results for this query are either generic 'SEO tips for small businesses' listicles or vendor tutorials that only cover their own tool, leaving a substantial gap for a multi-tool workflow guide built for a solo or two-person team.",
+      "outline": [
+        "Why Owning 5 SEO Tools and Using None of Them Fully Is the Real SMB SEO Problem in 2026",
+        "Layer 1 — Keyword Research and Topical Authority: How to Use AI to Find Gaps Your Competitors Are Missing",
+        "Layer 2 — On-Page Optimization at Scale: How to Brief, Write, and Score 15 Articles a Month Without Losing Quality",
+        "Layer 3 — Link Building and Digital PR: Which AI Tools Actually Help and Which Just Add Noise",
+        "Connecting the Three Layers: The Weekly SEO Workflow a Solo Marketer Can Realistically Sustain in 2026"
+      ]
+    },
+    {
+      "title": "How to Turn Client Wins Into AI-Assisted Case Studies That Rank, Convert, and Get Cited by AI Search Engines in 2026",
+      "slug": "how-turn-client-wins-into-ai-assisted-case-studies-rank",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "b2b case study content marketing ai",
+      "intent": "informational + production-focused — B2B SMB or agency marketer who knows case studies are valuable but finds them slow and difficult to produce consistently; wants to know how AI can accelerate the process without losing specificity or credibility",
+      "rationale": "No FastStrat article or proposal covers case study production methodology — this piece opens a new content cluster that serves both the content production intent (how to write case studies faster with AI) and the GEO intent (how to format case study results so AI search engines cite them), combining two of FastStrat's core themes in a format that has no overlap with anything previously published or proposed.",
+      "keywordRationale": "Someone searching 'b2b case study content marketing ai' is a B2B marketer who already values case studies but cannot produce them at the volume or speed the sales team needs — they want to know specifically how AI changes the production workflow without making the output sound templated or generic. Current top results are either 'why case studies matter' articles with no AI angle, or AI content tool landing pages that do not address the interview-to-publish production chain that makes case studies genuinely credible.",
+      "outline": [
+        "Why Case Studies Are the Highest-ROI B2B Content Format — and Why SMBs Still Don't Publish Enough of Them",
+        "The AI-Assisted Case Study Brief: 7 Questions That Generate 80% of a Compelling First Draft",
+        "Structuring the Case Study for GEO: How to Format Results and Quotes So AI Search Engines Cite You Directly",
+        "Distributing Your Case Study Across 5 Formats Without Writing 5 Separate Pieces",
+        "Building a Case Study Pipeline: How to Extract Stories From Your Customer Base Without Annoying Anyone"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    }
+  ]
+}

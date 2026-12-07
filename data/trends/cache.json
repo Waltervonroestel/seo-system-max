@@ -173,11 +173,11 @@
     "t": {
       "termino": "landing page checklist",
       "direccion": "baja",
-      "cambioAnual": -60,
-      "nivelActual": 4,
+      "cambioAnual": -97,
+      "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:32.296Z"
+    "cuando": "2026-12-07T23:27:14.390Z"
   },
   "US|best whatsapp bsp latam": {
     "t": {
@@ -727,7 +727,7 @@
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:33.965Z"
+    "cuando": "2026-12-07T23:27:17.886Z"
   },
   "US|ai website audit tool with scorecard": {
     "t": {
@@ -737,7 +737,7 @@
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-09T20:15:37.049Z"
+    "cuando": "2026-12-07T23:27:35.556Z"
   },
   "US|prompt engineering market": {
     "t": {
@@ -752,12 +752,12 @@
   "US|ai hallucination in marketing": {
     "t": {
       "termino": "ai hallucination in marketing",
-      "direccion": "baja",
-      "cambioAnual": -100,
+      "direccion": "sube",
+      "cambioAnual": 100,
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:42.146Z"
+    "cuando": "2026-12-07T23:27:24.929Z"
   },
   "US|advertising for mexican small businesses 2026": {
     "t": {
@@ -942,12 +942,12 @@
   "US|headlines that convert": {
     "t": {
       "termino": "headlines that convert",
-      "direccion": "sin-volumen",
-      "cambioAnual": 0,
+      "direccion": "baja",
+      "cambioAnual": -100,
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-23T21:48:11.287Z"
+    "cuando": "2026-12-07T23:27:19.629Z"
   },
   "US|checklista landing page": {
     "t": {
@@ -1007,7 +1007,7 @@
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:35.491Z"
+    "cuando": "2026-12-07T23:27:16.082Z"
   },
   "US|does prompting matter for ai b2b marketing": {
     "t": {
@@ -1082,12 +1082,12 @@
   "US|nike storytelling": {
     "t": {
       "termino": "nike storytelling",
-      "direccion": "baja",
-      "cambioAnual": -95,
-      "nivelActual": 0,
+      "direccion": "sube",
+      "cambioAnual": 100,
+      "nivelActual": 5,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:40.154Z"
+    "cuando": "2026-12-07T23:27:23.147Z"
   },
   "US|first party data strategy small business 2026": {
     "t": {
@@ -1318,5 +1318,45 @@
       "meses": 262
     },
     "cuando": "2026-11-30T23:06:12.186Z"
+  },
+  "US|ideal customer profile template": {
+    "t": {
+      "termino": "ideal customer profile template",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-07T23:34:24.278Z"
+  },
+  "US|writesonic vs copy.ai smb 2026": {
+    "t": {
+      "termino": "writesonic vs copy.ai smb 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-07T23:34:29.443Z"
+  },
+  "US|brand storytelling framework small business": {
+    "t": {
+      "termino": "brand storytelling framework small business",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-07T23:34:31.165Z"
+  },
+  "US|b2b case study content marketing ai": {
+    "t": {
+      "termino": "b2b case study content marketing ai",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-07T23:34:34.629Z"
   }
 }
