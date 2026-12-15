@@ -1,0 +1,171 @@
+{
+  "days": 28,
+  "totals": {
+    "clicks": 52,
+    "sessions": 1092,
+    "conversions": 0
+  },
+  "counts": {
+    "sale y no la clican": 25,
+    "entran y se van": 3,
+    "casi nadie la ve": 59,
+    "funcionando": 1
+  },
+  "recommendations": [
+    {
+      "kind": "technical-fix",
+      "target": "https://dev.faststrat.ai/",
+      "reason": "URL del entorno de desarrollo indexada en Google, compite con producción como contenido duplicado",
+      "cause": "Sin directiva noindex en el servidor dev, Google rastrea e indexa las mismas páginas que en producción, dividiendo la autoridad de enlace de cada artículo entre dos versiones del mismo contenido",
+      "evidence": "1 URL de entorno de desarrollo detectada en búsqueda: https://dev.faststrat.ai/ (hallazgo entorno-indexado)",
+      "sourceUrl": "",
+      "suggestion": "Añadir en el servidor de dev.faststrat.ai la cabecera HTTP: X-Robots-Tag: noindex, nofollow. Si el entorno usa .htaccess: Header set X-Robots-Tag \"noindex, nofollow\". Alternativamente, añadir al robots.txt de dev.faststrat.ai: User-agent: * / Disallow: /. Verificar en Google Search Console (propiedad dev.faststrat.ai) que la URL desaparece del índice en 2-4 semanas solicitando eliminación manual.",
+      "priority": "alta"
+    },
+    {
+      "kind": "technical-fix",
+      "target": "/mejores-bsp-de-whatsapp-para-latam-en-2026-comparativa-compl/",
+      "reason": "Slug truncado visible en el resultado de búsqueda a posición 4.2, derrumba el CTR a 0.24% cuando debería estar en 7-8%",
+      "cause": "El slug termina en '-compl' (versión recortada de '-completa'), señal visual de publicación automatizada sin revisión editorial; en el SERP los competidores muestran URLs limpias con nombre de país y formato de artículo revisado (EZContact, CRMWhata, AuroraInbox), lo que hace que el usuario perciba las URLs truncadas como menos confiables antes de hacer clic",
+      "evidence": "414 impr, pos 4.2, 1 clic. CTR real 0.24% vs ~7-8% esperado a esa posición. Pérdida estimada: ~25-28 clics por mes.",
+      "sourceUrl": "https://ezcontact.ai/es/blog/2026-07-05-mejores-bsp-whatsapp-latam-2026-mexico-colombia-argentina/",
+      "suggestion": "1) Crear nueva URL: /mejores-bsp-whatsapp-latam-2026-comparativa/ 2) Redirect 301: /mejores-bsp-de-whatsapp-para-latam-en-2026-comparativa-compl/ → /mejores-bsp-whatsapp-latam-2026-comparativa/ 3) Actualizar todos los enlaces internos que apunten a la URL antigua. 4) Revisar el sistema de publicación para identificar si existe un límite de caracteres en slugs que cause este truncamiento de forma sistémica.",
+      "priority": "alta"
+    },
+    {
+      "kind": "rewrite-title",
+      "target": "/how-to-write-headlines-that-convert/",
+      "reason": "2062 impresiones en posición 10.1 con CTR 0.39%, 6 veces por debajo del esperado para esa posición",
+      "cause": "El título 'How to Write Headlines That Convert: 15 Formulas (2026)' compite en el último lugar de página 1 contra resultados que añaden 'Actually', 'High-Converting' y —clave— prometen datos de A/B tests con ejemplos concretos. El contenido de la página ya incluye un A/B testing playbook real, pero el título no lo anuncia; el usuario que ya rechazó 9 resultados no ve motivo para hacer clic en el décimo",
+      "evidence": "8 clics sobre 2062 impresiones en pos 10.1, CTR 0.39%. Competidores en posiciones superiores: 'How to Write Headlines That Actually Convert in 2026' (ultimatedesigntools.com), 'Headline Writing Formulas That Convert in 2026' (toolsforwriting.com), 'How to Write High-Converting Advertising Headlines (Complete Guide 2026)' (mediasearchgroup.com)",
+      "sourceUrl": "https://ultimatedesigntools.com/blog/headline-analyzer-guide/",
+      "suggestion": "Cambiar el title tag a: '15 Headline Formulas That Convert: Real A/B Tests + Examples (2026)' (67 caracteres). Añadir meta description: 'Each formula includes a real before/after A/B test example and the CTR lift it produced. No filler — 15 formulas you can copy today.' (132 caracteres).",
+      "priority": "alta"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/how-nike-turns-storytelling-into-a-branding-superpower-optimized/",
+      "reason": "La URL original activa compite con la versión optimizada y divide las únicas 13 señales de clic reales del sitio",
+      "cause": "Dos páginas con contenido casi idéntico y el mismo titular base aparecen simultáneamente en el SERP de 'Nike storytelling branding'; la versión original ha caído a posición 40.8 pero sigue indexada y activa, restando autoridad a la página que ya funciona",
+      "evidence": "https://faststrat.ai/how-nike-turns-storytelling-into-a-branding-superpower/ aparece en SERP junto a la versión optimizada: 134 impr, pos 40.8, 1 clic. Versión optimizada: 837 impr, pos 6.6, 12 clics.",
+      "sourceUrl": "https://faststrat.ai/how-nike-turns-storytelling-into-a-branding-superpower-optimized/",
+      "suggestion": "Redirect 301: /how-nike-turns-storytelling-into-a-branding-superpower/ → /how-nike-turns-storytelling-into-a-branding-superpower-optimized/",
+      "priority": "alta"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/jasper-vs-copyai-vs-hubspot-ai-2026/",
+      "reason": "Dos URLs del mismo sitio aparecen simultáneamente en el SERP de comparación de herramientas IA, fragmentando 1824 impresiones",
+      "cause": "Con dos páginas activas sobre el mismo tema, Google no puede determinar cuál es la definitiva; la URL secundaria aparece directamente junto a la principal en resultados de búsqueda, confirmando la canibalización y diluyendo la señal de autoridad de ambas",
+      "evidence": "Ambas URLs aparecen en SERP al buscar 'jasper vs copy.ai vs hubspot ai 2026'. /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/: 552 impr, pos 5.6, 0 clics. /jasper-vs-copyai-vs-hubspot-ai-2026/: 1272 impr, pos 3.5, 1 clic.",
+      "sourceUrl": "https://dupple.com/learn/best-ai-for-content-writing",
+      "suggestion": "Redirect 301: /hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/ → /jasper-vs-copyai-vs-hubspot-ai-2026/",
+      "priority": "alta"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/landing-page-checklist-37-elements/",
+      "reason": "Cuatro URLs compiten por la misma intención con recuentos de elementos inconsistentes (37 vs 47), creando confusión de marca visible en el SERP además de fragmentar autoridad",
+      "cause": "El motor de publicación generó variantes del mismo checklist con distinto slug y número de elementos; un usuario que ve '37 elements' en un resultado y '47 elements' en otro del mismo dominio percibe descuido editorial antes de hacer clic; la inconsistencia daña la credibilidad del contenido además de dividir las 486 impresiones entre cuatro URLs",
+      "evidence": "/landing-page-checklist-37-elements/: 474 impr, pos 16.0, 1 clic. /ultimate-landing-page-checklist-2026-47-elements-actually/: 7 impr, pos 3.1, 0 clics. /landing-page-checklist-the-2026-guide/: 3 impr, pos 5.7, 0 clics. /the-ultimate-landing-page-checklist-for-2026-47-elements-tha/: 2 impr, pos 8.5, 0 clics.",
+      "sourceUrl": "https://mantasauk.com/articles/landing-page-2026-checklist/",
+      "suggestion": "Redirect 301 desde las tres URLs siguientes hacia /landing-page-checklist-37-elements/: (1) /landing-page-checklist-the-2026-guide/ → /landing-page-checklist-37-elements/ (2) /the-ultimate-landing-page-checklist-for-2026-47-elements-tha/ → /landing-page-checklist-37-elements/ (3) /ultimate-landing-page-checklist-2026-47-elements-actually/ → /landing-page-checklist-37-elements/. Una vez consolidado, unificar el recuento a un único número en el title tag de la página superviviente.",
+      "priority": "alta"
+    },
+    {
+      "kind": "technical-fix",
+      "target": "/ab-testing-small-business-when-worth-it/",
+      "reason": "Tres URLs con slugs truncados delatan publicación automatizada sin revisión editorial; son visibles en el SERP y en los resultados de búsqueda",
+      "cause": "El sistema de publicación tiene un límite de caracteres para slugs que corta las URLs a media palabra; el slug '-when-worth-it' trunca el título original, '-honest-reviews-p' se corta antes de completar la palabra, y '/transform-your-marketing-with-faststrat-ai/' puede estar recortando un título más largo. Este patrón sistémico afectará a cualquier artículo nuevo con título largo",
+      "evidence": "3 URLs con slug truncado detectadas: /ab-testing-small-business-when-worth-it/, /best-seo-tools-for-small-businesses-in-2026-honest-reviews-p/, /transform-your-marketing-with-faststrat-ai/ (hallazgo slug-truncado)",
+      "sourceUrl": "",
+      "suggestion": "Las tres URLs serán redirigidas como parte de los clusters correspondientes (ab-testing → /seo-for-small-business-2026/, best-seo-tools → /seo-for-small-business-2026/, transform → /chatgpt-vs-claude-vs-faststrat-marketing/). La acción sistémica: identificar y eliminar el límite de caracteres en el generador de slugs del CMS, o configurar una regla de publicación que requiera revisión manual antes de publicar cualquier artículo cuyo slug generado automáticamente difiera del título en más de un 20%.",
+      "priority": "alta"
+    },
+    {
+      "kind": "add-cta",
+      "target": "/",
+      "reason": "0 conversiones en 28 días con 1092 sesiones y 8 clics en todo el sitio por 2 usuarios; el embudo no existe porque las páginas no piden ninguna acción",
+      "cause": "GA4 no registra ningún evento de tipo cta_click, form_start, sign_up ni button_click. Con 183 scroll events y 8 click events, las páginas se leen pero no convierten porque no hay ningún punto de decisión rastreable. El problema no está después del clic (en la app de registro) sino antes: nadie llega a hacer clic en nada",
+      "evidence": "Eventos registrados en 28 días: page_view 4845, scroll 183, click 8 (solo 2 usuarios). Conversiones: 0. /get-pricing tiene 10 sesiones y 1 clic; no hay eventos de CTA vinculados.",
+      "sourceUrl": "",
+      "suggestion": "1) Añadir en cada artículo largo, en posición visible sin scroll en móvil, un botón con texto: 'Get your free FastStrat AI audit — no credit card' vinculado a /free-ai-website-audit-tool/. 2) Configurar en GA4 vía GTM un evento 'cta_click' disparado por clic en ese elemento específico, con parámetro 'page_location' para saber qué artículo convierte mejor. 3) Si el flujo de registro ocurre en un dominio externo (app.faststrat.ai o similar), implementar cross-domain tracking en GTM para no perder la sesión en el momento del clic y poder atribuir conversiones a artículos. Sin el paso 3, el 0 en conversiones seguirá sin causa diagnósticable.",
+      "priority": "alta"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/seo-for-small-business-2026/",
+      "reason": "Tres URLs secundarias fragmentan 2339 impresiones del cluster de búsquedas relacionadas con 'small business marketing'",
+      "cause": "El motor de publicación creó páginas sobre AB testing, herramientas SEO y presupuesto de marketing que comparten señales de ranking con la guía SEO principal; ninguna escala porque la autoridad se divide entre cuatro URLs donde debería concentrarse en una",
+      "evidence": "/best-seo-tools-small-business-2026/: 652 impr, pos 9.1, 1 clic. /ab-testing-small-business-when-worth-it/: 310 impr, pos 20.4, 1 clic. /small-business-marketing-budget-what-percentage-revenue/: 111 impr, pos 14.5, 1 clic.",
+      "sourceUrl": "https://www.pinnacles.ai/blog/seo-for-small-business-2026",
+      "suggestion": "Redirect 301: (1) /ab-testing-small-business-when-worth-it/ → /seo-for-small-business-2026/ (slug truncado; no recuperará tráfico propio). (2) /best-seo-tools-small-business-2026/ → /seo-for-small-business-2026/ si el contenido es una subsección del SEO guide; añadir esa subsección a la página superviviente para absorber la intención. Nota: /small-business-marketing-budget-what-percentage-revenue/ responde a una intención de búsqueda distinta ('what percentage of revenue') y tiene artículo propio en el inventario publicado; verificar si comparte las mismas queries antes de redirigirla; si las queries son distintas, añadir canonical a /seo-for-small-business-2026/ y no redirigir.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/agency-vs-diy-vs-ai-marketing-smb/",
+      "reason": "Una página de producto/about de FastStrat compite con la comparativa editorial, distorsionando la señal de Google sobre cuál URL responde a la intención del usuario",
+      "cause": "'/faststrat-your-ai-powered-marketing-agency/' tiene contenido comercial de producto que rankea en posición 2.0 para queries sobre la decisión 'agencia vs DIY vs IA'; esto confunde a Google entre una página de ventas y un artículo editorial que responde la misma pregunta, impidiendo que cualquiera de las dos escale",
+      "evidence": "/agency-vs-diy-vs-ai-marketing-smb/: 127 impr, pos 7.2, 0 clics. /faststrat-your-ai-powered-marketing-agency/: 21 impr, pos 2.0, 0 clics. /marketing-agency-vs-diy-ai-tools-2026/: 2 impr, pos 13.5, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirect 301: (1) /faststrat-your-ai-powered-marketing-agency/ → /agency-vs-diy-vs-ai-marketing-smb/ (2) /marketing-agency-vs-diy-ai-tools-2026/ → /agency-vs-diy-vs-ai-marketing-smb/",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/whatsapp-business-pymes-latam-guia-2026/",
+      "reason": "La página de precios de WhatsApp LATAM existe como URL independiente cuando debería ser una sección dentro de la guía principal",
+      "cause": "Alguien buscando precios de WhatsApp Business para LATAM y alguien buscando la guía general aterrizan en dos páginas distintas del mismo sitio, fragmentando autoridad y confundiendo a Google sobre cuál es la URL definitiva para el tema WhatsApp LATAM PYMEs",
+      "evidence": "/whatsapp-business-pricing-latam-2026/: 7 impr, pos 5.3, 0 clics. /whatsapp-business-pymes-latam-guia-2026/: 108 impr, pos 6.5, 0 clics.",
+      "sourceUrl": "https://www.simla.com/blog/proveedores-whatsapp-business-api",
+      "suggestion": "Redirect 301: /whatsapp-business-pricing-latam-2026/ → /whatsapp-business-pymes-latam-guia-2026/. Verificar que la guía principal incluye una sección de precios detallada para absorber esa intención antes de hacer el redirect.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/zero-dollar-marketing-strategy-bootstrapped-smb/",
+      "reason": "Email marketing para PYMEs y estrategia zero-dollar comparten queries de 'marketing bajo presupuesto para PYMEs', dividiendo 199 impresiones entre dos URLs",
+      "cause": "Una persona buscando cómo hacer marketing sin presupuesto puede aterrizar en la guía de email o en la de zero-dollar según cómo formule la query; ambas compiten por la misma posición sin que ninguna se consolide como autoridad del tema",
+      "evidence": "/email-marketing-strategy-smb-zero-to-10k/: 87 impr, pos 16.8, 0 clics. /zero-dollar-marketing-strategy-bootstrapped-smb/: 112 impr, pos 43.8, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirect 301: /email-marketing-strategy-smb-zero-to-10k/ → /zero-dollar-marketing-strategy-bootstrapped-smb/. Añadir a la página superviviente una sección 'Email marketing de coste cero: de 0 a los primeros 10k' para absorber la intención específica de la URL redirigida.",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/marketing-pymes-mexicanas-2026/",
+      "reason": "Tres URLs mezclan geografías (México, Argentina, genérico) compitiendo por las mismas queries de 'marketing pymes LATAM 2026'",
+      "cause": "Páginas sobre PYMEs mexicanas y argentinas comparten señales de ranking de 'marketing pymes latinoamérica 2026' porque los motores de búsqueda no pueden determinar si la intención es local o regional; fragmentan 92 impresiones sin que ninguna establezca autoridad sobre el tema",
+      "evidence": "/marketing-pymes-mexicanas-2026/: 71 impr, pos 8.0, 2 clics. /marketing-pymes-argentinas-presupuesto-limitado/: 20 impr, pos 10.2, 0 clics. /como-hacer-plan-marketing-anual-pymes-2026/: 1 impr, pos 10.0, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirect 301: (1) /como-hacer-plan-marketing-anual-pymes-2026/ → /marketing-pymes-mexicanas-2026/ (2) /marketing-pymes-argentinas-presupuesto-limitado/ → /marketing-pymes-mexicanas-2026/ (si no existe una URL de LATAM general más fuerte; si se crea una página de LATAM genérica, redirigir ambas allí en su lugar).",
+      "priority": "media"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/chatgpt-vs-claude-vs-faststrat-marketing/",
+      "reason": "Una URL con slug truncado compite con la comparativa de herramientas IA, fragmentando 70 impresiones",
+      "cause": "'/transform-your-marketing-with-faststrat-ai/' comparte queries de 'herramientas IA para marketing' con la comparativa directa; al tener contenido superpuesto y slug posiblemente truncado, divide la pequeña señal de autoridad disponible entre dos URLs",
+      "evidence": "/chatgpt-vs-claude-vs-faststrat-marketing/: 67 impr, pos 18.6, 0 clics. /transform-your-marketing-with-faststrat-ai/: 3 impr, pos 6.0, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirect 301: /transform-your-marketing-with-faststrat-ai/ → /chatgpt-vs-claude-vs-faststrat-marketing/",
+      "priority": "baja"
+    },
+    {
+      "kind": "consolidate",
+      "target": "/marketing-ia-latam-tendencias-2026/",
+      "reason": "WhatsApp vs SMS en LATAM comparte señales de ranking con la página de tendencias IA LATAM, fragmentando 52 impresiones",
+      "cause": "Ambas páginas comparten el contexto geográfico (LATAM) y el tema de canales digitales modernos; Google las trata como competidoras para las mismas búsquedas de 'marketing digital LATAM 2026', impidiendo que cualquiera de las dos alcance autoridad sobre el tema",
+      "evidence": "/marketing-ia-latam-tendencias-2026/: 31 impr, pos 6.3, 0 clics. /whatsapp-vs-sms-marketing-latam-smbs-2026-open-rates/: 21 impr, pos 7.9, 0 clics.",
+      "sourceUrl": "",
+      "suggestion": "Redirect 301: /whatsapp-vs-sms-marketing-latam-smbs-2026-open-rates/ → /marketing-ia-latam-tendencias-2026/. Añadir a la página superviviente una sección de comparativa WhatsApp vs SMS para absorber esa intención específica.",
+      "priority": "baja"
+    }
+  ],
+  "limits": [
+    "Cero conversiones registradas en el periodo. Sin conversiones no se puede decir qué contenido convierte, solo qué se lee."
+  ],
+  "report": "## El panorama\n\n52 clics desde búsqueda en 28 días. Las 1092 sesiones de GA4 parecen más, pero el 86.8% llega como \"(direct)\" con 5 segundos de permanencia media: esa cifra no es tráfico humano, es tráfico automatizado —bots o crawlers— que infla los totales. El volumen real de sesiones humanas con algún nivel de intención está más cerca de 150-170: 96 de Google orgánico (10s), 5 de Bing (104s), 6 de ChatGPT (37s), más la fracción interesada del directo.\n\nAntes de leer cualquier número de impresiones: el 28.5% de las consultas que generan impresiones tiene forma de prompt de asistente IA —\"vergleiche jasper mit hubspot... erstelle\"— y todas acumulan 1384 impresiones con 0 clics. Los asistentes rastrean para sintetizar y no hacen clic; eso es la norma en esas superficies, no un fallo de título. Esto explica el caso más llamativo del sitio: `/jasper-vs-copyai-vs-hubspot-ai-2026/` aparece en posición 3.5 con 1272 impresiones, pero su CTR real es 0.08%. La posición no es falsa —Google sí la coloca ahí—, pero quien la activa es Gemini o un modelo alemán rastreando datos para una respuesta sintetizada, no el dueño de PYME que busca qué herramienta comprar.\n\n0 conversiones. 8 clics por 2 usuarios en todo el sitio en 28 días. El embudo no existe porque las páginas no piden ninguna acción rastreable. El problema no está en el flujo de registro; está en que nadie llega al botón.\n\n## Qué está funcionando y por qué\n\nUna sola página cumple el criterio \"funcionando\": `/how-nike-turns-storytelling-into-a-branding-superpower-optimized/`, con 12 clics, posición 6.6 y 11 segundos de permanencia media. Funciona porque la intención de búsqueda es informativa y de marca —alguien busca explícitamente el caso Nike—, el título describe el beneficio exacto (\"Branding Superpower\"), y el contenido es lo suficientemente concreto como para retener. Ese patrón —intención informativa específica + título que promete el beneficio exacto + contenido que lo cumple— es replicable y es el único estándar de calidad que los datos de este periodo justifican.\n\nLos canales con mejor calidad de tráfico son Bing (104 segundos de media en 5 sesiones) y ChatGPT (37 segundos en 6 sesiones). Cuando alguien llega con intención real, el contenido lo retiene. Los 15 asistentes de IA que sí generan sesiones (Gemini 8, ChatGPT 6, Perplexity 1) se comportan de forma opuesta: Gemini se va en 3 segundos —está extrayendo datos—, ChatGPT se queda 37 segundos —hay un humano detrás que recibió la recomendación y vino a verificar—. La brecha entre las 312 consultas-prompt con 0 clics y las 6 sesiones valiosas de ChatGPT es una decisión editorial, no un problema técnico: si el objetivo es tráfico, el contenido necesita ángulos que el asistente no pueda sintetizar completamente; si el objetivo es autoridad de marca, ser citado como fuente ya tiene valor propio y no hay nada que arreglar.\n\n## Qué no está funcionando y por qué\n\n**Canibalización estructural en todo el sitio.** Hay 11 grupos donde el motor de publicación creó varias páginas sobre el mismo tema. El efecto es idéntico en todos: las señales de autoridad se reparten entre dos, tres o cuatro URLs, y ninguna escala. La más costosa en impresiones es el cluster \"small business marketing\" (2339 impresiones fragmentadas en cuatro URLs), seguida del cluster Jasper (1824 en dos URLs). En la búsqueda de \"jasper vs copy.ai vs hubspot 2026\" aparecen simultáneamente dos URLs de faststrat.ai en el SERP —`/jasper-vs-copyai-vs-hubspot-ai-2026/` y `/hubspot-breeze-vs-jasper-ai-vs-copy-ai-in-2026-which-ai-tool/`—, lo que confirma a Google que el sitio no tiene claro cuál es la página definitiva sobre ese tema.\n\n**WhatsApp BSP con slug truncado en posición 4.2.** La URL `/mejores-bsp-de-whatsapp-para-latam-en-2026-comparativa-compl/` aparece en la cuarta posición orgánica con 414 impresiones, y tiene 1 clic (CTR 0.24%). La causa no está en el contenido ni en la posición: el slug cortado a media palabra (`-compl` en vez de `-completa`) es visible bajo el título en el resultado de búsqueda antes de que el usuario decida hacer clic. En el mismo SERP aparecen competidores con títulos limpios —\"Los Mejores BSP de WhatsApp para LATAM 2026: Comparativa Real para México, Colombia y Argentina\" (EZContact), \"8 Mejores Proveedores WhatsApp Business API: Precios LatAm 2026\" (CRMWhata)— que leen como publicaciones editoriales revisadas. A posición 4 el CTR esperado es 7-8%; con 414 impresiones, estamos perdiendo aproximadamente 25-28 clics por mes solo en esta URL.\n\n**Headlines en posición 10.1 con CTR 0.39%.** Con 2062 impresiones —la mayor concentración del sitio en una página— y 8 clics, el CTR está 6 veces por debajo de lo esperado para posición 10. El título actual (\"How to Write Headlines That Convert: 15 Formulas (2026)\") compite en el último puesto de página 1 contra resultados que dicen \"Actually Convert\", \"High-Converting Advertising Headlines\", y que prometen datos de A/B tests con ejemplos concretos. El contenido de la página ya incluye un A/B testing playbook con ejemplos reales, pero el título no lo anuncia; el usuario que rechazó 9 resultados anteriores no encuentra motivo para hacer clic en el décimo.\n\n**El funnel se corta antes de cualquier CTA.** GA4 registra 4845 page_views, 183 scroll events, y 8 click events por 2 usuarios. No hay eventos de tipo `cta_click`, `form_start`, `sign_up` ni `button_click`. Las páginas funcionan como biblioteca de contenido sin ninguna salida al producto. Con 0 conversiones no hay nada que optimizar en el flujo de registro porque nadie llega a él; el problema está en que las páginas no piden nada o el CTA no es visible sin scroll.\n\n**dev.faststrat.ai indexado.** Una URL de entorno de desarrollo está siendo rastreada e indexada por Google. Al tener el mismo contenido que producción, crea contenido duplicado que divide la señal de autoridad de cada artículo entre dos versiones del mismo sitio.\n\n**Los clusters restantes** (agency vs DIY, zero dollar marketing, PYMEs LATAM, ChatGPT vs Claude, marketing IA LATAM) merecen acción pero son más pequeños —entre 52 y 199 impresiones cada uno—. Todos son uno o dos redirects hacia URLs supervivientes ya identificadas.\n\n## Lo que yo haría, por orden de impacto\n\n1. **Bloquear dev.faststrat.ai.** El menor esfuerzo de este lote y el único que afecta positivamente a todas las demás páginas al mismo tiempo. Mientras esté indexado, Google ve dos versiones de cada artículo publicado.\n\n2. **Corregir el slug de la página BSP de WhatsApp.** La posición 4.2 ya está ganada; el slug visible en el SERP es lo que impide el clic. Con 414 impresiones a esa posición, un redirect 301 a una URL limpia puede recuperar ~25 clics mensuales. Eso es más del 48% del total actual del sitio, con cero contenido nuevo.\n\n3. **Reescribir el título de `/how-to-write-headlines-that-convert/`.** 2062 impresiones en posición 10 esperando un título que se diferencie de los 9 resultados que ya vio el usuario. El contenido ya tiene lo que hace falta (A/B tests reales, ejemplos); hay que anunciarlo en el título.\n\n4. **Redirigir el duplicado de Nike.** La única página \"funcionando\" del sitio tiene un clon activo en posición 40.8 que le resta señales de enlace. Un redirect 301 protege lo que ya funciona.\n\n5. **Consolidar los clusters de Jasper y landing page checklist.** Dos y cuatro redirects respectivamente. En el cluster de landing page hay además un problema de marca: una URL dice \"37 elements\" y otra dice \"47 elements\"; la inconsistencia es visible en el SERP.\n\n6. **Añadir un CTA rastreable en cada artículo.** Con 0 conversiones el problema no es el volumen; es que las páginas no piden nada. Se necesita el texto del botón, el evento en GA4, y —si el registro ocurre en un dominio externo— cross-domain tracking para no perder la sesión.\n\n7. **Redirigir los 9 clusters restantes** (SEO small business, WhatsApp LATAM, agency vs DIY, zero dollar, PYMEs LATAM, ChatGPT vs Claude, marketing IA LATAM) en un único sprint. Las URLs supervivientes ya están identificadas; es trabajo de configuración, no de contenido.",
+  "generadoEn": "2026-12-15T07:30:08.072Z"
+}

@@ -1,0 +1,216 @@
+{
+  "weekOf": "2026-12-15",
+  "generatedAt": "2026-12-15T07:18:40.683Z",
+  "source": "auto-weekly",
+  "summary": "Ten ideas anchored to live GSC signals and December 2026 research: Claude vs ChatGPT, Series B LTV:CAC benchmarks, homepage vs landing page strategy, entity SEO for AI engines, competitive intelligence automation, agentic B2B prospecting, ICP operationalization in AI workflows, AI tool ROI formula for paid campaigns, WhatsApp Cloud API vs BSP for LATAM, and dark-traffic attribution from AI search. (1 idea(s) descartada(s): 1 por repetir algo ya propuesto o escrito, 0 por pisarse con otro título.)",
+  "research": {
+    "competitors": [
+      "HubSpot dominates landing page optimization, GA4 setup, and ICP content with high-authority comprehensive guides but publishes nothing LATAM-specific and no agentic prospecting workflows for SMBs — leaving the execution-layer content almost entirely open.",
+      "Jasper and Copy.ai are flooding the zone with head-to-head AI tool comparisons and pricing breakdowns in December 2026 but neither covers entity SEO for AI search, LTV:CAC analysis for SaaS founders at a specific funding stage, or dark-traffic attribution from AI answer engines.",
+      "Writesonic focuses on SEO blog content and pricing comparisons for SMBs; gap: no content on WhatsApp Cloud API decisions for LATAM or a concrete ROI formula for AI tools relative to ad spend.",
+      "getpassionfruit.com and contentforai.com rank for 'Claude vs ChatGPT for marketing' with brief generic comparisons — no SMB-specific decision matrix, no agent-stack compatibility angle, and no task-by-task test results for lean teams running agentic marketing stacks."
+    ],
+    "trends": [
+      "The citation economy is real: 88% of marketers are now optimizing for AI-generated responses (AEO/GEO) and brand mentions on authoritative third-party domains are becoming the new backlinks for AI search ranking in 2026.",
+      "Agentic AI went mainstream for SMBs: 'agentic ai' hits 111k searches/month up 37% YoY; businesses are deploying multi-step autonomous agents for prospecting, reporting, and campaign management — not just one-shot copilots.",
+      "Dark traffic from AI answer engines (ChatGPT, Perplexity, Gemini) is creating an attribution crisis — clicks arrive with no HTTP referrer, land in GA4 as direct, and make it impossible to justify GEO investment without new proxy-signal measurement approaches.",
+      "89% of B2B marketers write copy with AI but only ~39% see real ROI — the gap is in execution and workflow design, not adoption; practical how-to content is outperforming thought leadership on AI in SMB engagement metrics across the board.",
+      "Voice and multimodal search are accelerating toward 2027: structured data, schema markup, and consistent brand entity recognition across the web are becoming prerequisites for AI-era discoverability, not optional add-ons."
+    ]
+  },
+  "ideas": [
+    {
+      "title": "Is a 2.5x LTV:CAC Ratio Healthy for a Series B SaaS in 2026? Benchmarks, Context, and What to Fix Next",
+      "slug": "2-5x-ltv-cac-ratio-healthy-series-b-saas-2026-benchmarks",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "ltv to cac ratio series b saas 2026",
+      "intent": "Informational / evaluative — SaaS founder or CFO preparing for a board meeting or fundraising round who needs stage-specific benchmark data to diagnose their unit economics",
+      "rationale": "No prior article covers this topic; targets a high-value decision-maker asking the exact question our GSC confirms (60 impr, pos 7.7: 'is a 2.5x ltv to cac ratio healthy for a series b software company?') and answers it with 2026 benchmark data by stage, ACV band, and GTM motion — not another generic '3:1 is good' post.",
+      "keywordRationale": "The person searching this exact phrase is likely days away from a board meeting or investor call and needs a precise benchmark answer, not a primer on what LTV:CAC means. Current top results give generic ranges (3:1) without Series B-specific context, payback period interplay, or the five operational levers that actually move the ratio without increasing acquisition spend.",
+      "outline": [
+        "The Short Answer: What 2.5x Means for a Series B SaaS (and Why Context Changes Everything)",
+        "2026 LTV:CAC Benchmarks by Funding Stage, ACV Band, and GTM Motion",
+        "Why Series B Investors Read 2.5x Differently Than Seed-Stage Investors Do",
+        "5 Levers to Improve Your Ratio Without Growing Your Acquisition Budget",
+        "The One-Page LTV:CAC Health Card to Bring to Your Next Board Meeting"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Homepage vs Landing Page in 2026: Which One to Optimize First and What Rules Apply to Each",
+      "slug": "homepage-vs-landing-page-2026-which-one-optimize-first-what",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "homepage vs landing page optimization smb 2026",
+      "intent": "Informational / educational — SMB owner or early-stage marketer confused about which page type to prioritize and whether the same conversion rules apply to both",
+      "rationale": "Differentiates from our published 'The Ultimate Landing Page Checklist for 2026: 47 Elements That Actually Convert' by addressing the upstream confusion — most SMBs route paid traffic to their homepage and don't know if the same rules apply — which Google Autocomplete confirms with 'home page checklist' appearing alongside 'landing page checklist' as a derivative query.",
+      "keywordRationale": "Someone searching this has usually already read a landing page guide and realized their homepage also gets paid traffic, creating confusion about which optimization playbook to follow. Current results either treat the two in separate silos or conflate them entirely, leaving the core SMB decision — which page to fix first with limited time and budget — completely unanswered.",
+      "outline": [
+        "The One Difference That Changes Every Optimization Decision: Conversion Goal vs Brand Entry Point",
+        "Homepage Optimization Rules: What You Can and Cannot Borrow From Landing Page Playbooks",
+        "Landing Page Rules: When a Dedicated Page Statistically Outperforms Sending Traffic to Your Homepage",
+        "How to Split Paid vs Organic Traffic Between Homepage and Landing Pages in 2026",
+        "The 5-Question Flowchart: Which Page to Build or Fix First"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Entity SEO for SMBs in 2026: The 5-Step Brand Authority Build That Teaches AI Search Engines Who You Are",
+      "slug": "entity-seo-smbs-2026-5-step-brand-authority-build-teaches-ai",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "entity seo small business 2026",
+      "intent": "How-to / technical — SMB owner or in-house marketer who understands GEO/AEO conceptually and now wants the technical entity layer executed in practical, budget-conscious steps",
+      "rationale": "Differentiates from PROPOSED 'GEO KPIs for SMBs in 2026: 8 Metrics That Actually Prove Your AI Search Optimization Is Working' (measurement) and PROPOSED 'Your Brand Is Being Summarized by AI Right Now' (content strategy) by tackling the prerequisite technical layer — knowledge panels, structured data, Wikidata entries, consistent entity mentions — that those articles assume you have already completed.",
+      "keywordRationale": "Someone searching 'entity SEO small business 2026' suspects their brand isn't being recognized as an authority by AI engines and wants a checklist they can execute without hiring an SEO agency. Most results are either developer-focused (too deep) or generic authority-building advice (too shallow), and neither walks an SMB through the entity recognition stack at an actionable, sub-$500/month level.",
+      "outline": [
+        "What Entity SEO Is and Why It's the Foundation Layer Every GEO Strategy Requires First",
+        "Step 1: Audit Your Brand Entity — What AI Search Engines Currently Know (and Get Wrong) About You",
+        "Steps 2–3: Lock Down Schema Markup, Structured Data, and Your Knowledge Panel",
+        "Steps 4–5: Build Consistent Citations and Earn Mentions on Authoritative Third-Party Domains",
+        "Monitoring and Correcting: How to Know When AI Engines Update Their Understanding of Your Brand"
+      ]
+    },
+    {
+      "title": "AI Competitive Intelligence for SMBs: 5 Automated Workflows to Monitor Competitors Without a Research Team",
+      "slug": "ai-competitive-intelligence-smbs-5-automated-workflows",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "ai competitive intelligence small business 2026",
+      "intent": "How-to / workflow — SMB marketer or small agency who wants a systematized way to track competitor content, pricing, and AI search share-of-voice without manual daily monitoring",
+      "rationale": "First competitive-intelligence-specific article in the pipeline; differentiates from tool comparison articles (which help you pick tools) by showing the specific automated workflows you run after picking them — including agentic monitoring for content changes, pricing shifts, social sentiment, and AI search citation tracking that no current FastStrat article covers.",
+      "keywordRationale": "Someone searching 'AI competitive intelligence small business' knows manual monitoring doesn't scale and wants proof that AI agents can do it reliably at an SMB budget. Most content on this topic is either enterprise-oriented (Crayon, Klue, six-figure budgets) or generic strategy advice — there is a clear gap for a workflow-first playbook that works with tools under $200/month.",
+      "outline": [
+        "Why Traditional Competitor Monitoring Fails SMBs (and What Agentic AI Changes in 2026)",
+        "Workflow 1: Automated Competitor Content and SEO Change Detection",
+        "Workflows 2–3: Price Change Monitoring and Social Sentiment Tracking With AI Agents",
+        "Workflows 4–5: AI Search Share-of-Voice Tracking and New Backlink Alert Automation",
+        "How to Build a Weekly Competitor Intelligence Brief Your Whole Team Actually Reads"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Agentic AI for B2B Sales Prospecting: How SMBs Are Using Autonomous Agents to Find, Score, and Reach Cold Leads in 2026",
+      "slug": "agentic-ai-b2b-sales-prospecting-how-smbs-using-autonomous",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "agentic ai b2b prospecting smb 2026",
+      "intent": "How-to / workflow — B2B SMB founder or sales lead ready to automate top-of-funnel prospecting with AI agents beyond simple email sequence tools",
+      "rationale": "Differentiates from PROPOSED 'WhatsApp AI for B2B Lead Nurturing in LATAM' (mid/bottom-funnel, warm leads, specific channel) by targeting the top-of-funnel step — autonomous identification, enrichment, scoring, and first contact of cold leads — which is the upstream workflow that feeds any nurturing pipeline and maps directly to the fastest-rising keyword category in our trend research ('agentic ai' up 37% YoY).",
+      "keywordRationale": "Someone searching 'agentic AI B2B prospecting' has already tried semi-automated outreach tools and wants full agent orchestration — they need proof this works at SMB scale and a blueprint to implement it under $500/month. Most content on agentic prospecting is vendor marketing (theoretical use cases) or enterprise case studies with six-figure tooling budgets; a practical, tool-agnostic playbook for lean teams is essentially uncontested in search results today.",
+      "outline": [
+        "Why B2B Prospecting Is the Perfect First Job for an Autonomous AI Agent",
+        "Phase 1: Building Your Prospecting Agent — ICP Matching, Data Sources, and Contact Enrichment",
+        "Phase 2: AI-Scored Lead Prioritization — What Signals Actually Predict Fit in 2026",
+        "Phase 3: First-Touch Outreach — How Agents Draft and Send Without Triggering Spam Filters or Sounding Like Automation",
+        "The 3 Handoff Points Where Your Agent Must Stop and a Human Must Take Over"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "From ICP to AI Agent Instruction: How to Encode Your Ideal Customer Profile Into Prompts and Automations That Actually Use It",
+      "slug": "icp-ai-agent-instruction-how-encode-your-ideal-customer",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "ideal customer profile ai automation prompts 2026",
+      "intent": "How-to / workflow — marketer who already has an ICP and wants to wire it into AI tools so it influences outputs rather than collecting dust as a static document",
+      "rationale": "Differentiates from PROPOSED 'How to Build an Ideal Customer Profile With AI in 2026: The 9-Field Framework' (which covers constructing the ICP) by tackling the operationalization step — translating each ICP field into AI prompt variables, automation triggers, and agent context windows — which the GSC signal for 'ideal customer profile template' (103 impr, pos 30.4) confirms is the practical next-step question most searchers actually have.",
+      "keywordRationale": "Someone searching 'ideal customer profile template' in 2026 usually already knows what an ICP is — they want a ready-to-use structure they can plug directly into their tools, not another explanation of the concept. No existing content translates ICP fields into AI prompt syntax, automation trigger rules, or agent context instructions; there is an uncontested gap between 'build your ICP' content and 'your AI tools actually reflect your ICP' outcomes.",
+      "outline": [
+        "Why Your ICP Is Probably a Document Nobody Uses — and Why AI Tooling Is Making the Problem Worse",
+        "The ICP-to-Prompt Translation: Turning Each Field Into an AI Context Variable With Examples",
+        "Wiring Your ICP Into Content Workflows: Reusable Prompt Templates Your AI Tools Will Actually Follow",
+        "ICP as an Automation Trigger: Building Lead Scoring and Segmentation Rules Directly From ICP Fields",
+        "Keeping Your ICP Alive: How to Let AI Agents Flag When Your Ideal Customer Profile Is Drifting"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "Is Your AI Marketing Tool Worth the Subscription? The 3-Metric ROI Formula for SMBs Running Paid Campaigns",
+      "slug": "your-ai-marketing-tool-worth-subscription-3-metric-roi",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "ai marketing tool roi formula smb paid campaigns 2026",
+      "intent": "Evaluative / decision-making — SMB owner or agency manager paying for AI marketing tools who needs a concrete formula to decide whether to keep, cut, or upgrade each subscription",
+      "rationale": "Differentiates from PROPOSED 'What Should an SMB Actually Pay for an AI Marketing Platform in 2026? The Buyer's Pricing Tier Breakdown' (which answers 'what does it cost?') by answering the financially actionable follow-up question our GSC confirms at 119 impr, pos 6.1: given what I'm paying, how do I calculate whether it's earning its keep as a percentage of ad spend?",
+      "keywordRationale": "Someone searching 'AI marketing SaaS pricing per client SMB percentage of ad spend' is building a business case — either to justify the spend internally or to price AI services for their own clients — and they need a calculation framework, not another pricing page. No existing content combines AI tool cost benchmarks with the specific output metrics (time saved, campaign lift, cost-as-percentage-of-spend) that definitively justify or kill a monthly subscription.",
+      "outline": [
+        "The Question Nobody Answers: Is Your AI Marketing Subscription Actually Earning Its Keep?",
+        "Metric 1: Time-to-ROI — Calculating Hours Saved and What That Recovered Time Is Actually Worth",
+        "Metric 2: Campaign Performance Lift — How to Isolate the AI Tool's Contribution to Real Results",
+        "Metric 3: Cost as a Percentage of Ad Spend — The Healthy Range for SMBs in 2026",
+        "The 15-Minute Monthly AI Tool Audit: Keep, Cut, or Upgrade Decision Framework"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "WhatsApp Cloud API vs BSP for LATAM SMBs in 2026: When to Go Direct and When to Use a Partner",
+      "slug": "whatsapp-cloud-api-vs-bsp-latam-smbs-2026-when-go-direct",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "whatsapp cloud api vs bsp latam smb 2026",
+      "intent": "Comparative / decision-making — LATAM tech-savvy SMB or agency choosing between Meta's official Cloud API and a managed BSP for their WhatsApp marketing and automation infrastructure",
+      "rationale": "Differentiates from PUBLISHED 'Mejores BSP de WhatsApp para LATAM en 2026' (Spanish, assumes you've already decided to use a BSP and compares options) by being in English and answering the upstream architectural question our 949-impression, pos 3.6 unexploited GSC signal confirms: should you use a BSP at all, or build directly on the Cloud API?",
+      "keywordRationale": "Someone searching 'best WhatsApp BSP LATAM' in English is a technical founder or agency evaluating infrastructure options — they're past basics and want the actual tradeoff analysis between BSP managed services and the Cloud API's self-serve model. Most content is either vendor-sponsored (pushing BSPs) or Meta developer documentation (too technical), with nothing addressing the SMB business-decision layer: compliance risk, local support, integration complexity, and total cost of ownership in the LATAM market context.",
+      "outline": [
+        "The WhatsApp Infrastructure Decision: Why Getting This Right Matters More Than Which BSP You Pick",
+        "What You Get With the Cloud API: Capabilities, Pricing, and What You Have to Build Yourself",
+        "What a BSP Actually Adds: Compliance Support, Local Integrations, and the Real Cost Premium",
+        "5 LATAM-Specific Factors That Usually Push SMBs Toward a BSP (and 2 That Point the Other Way)",
+        "The Decision Matrix: 7 Business Scenarios — Cloud API or BSP?"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    },
+    {
+      "title": "How to Attribute Content Marketing ROI When AI Search Doesn't Pass Referral Data: The SMB Dark Traffic Playbook",
+      "slug": "how-attribute-content-marketing-roi-when-ai-search-doesn-t",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "content attribution ai search dark traffic smb 2026",
+      "intent": "How-to / problem-solving — SMB marketer or agency who has invested in GEO/AEO content and sees unexplained direct traffic spikes in GA4 they suspect come from AI answer engines but cannot attribute",
+      "rationale": "Differentiates from PUBLISHED 'Why 59% of SMBs Can't Prove Their AI Marketing ROI in 2026, And the Measurement Framework That Fixes It' (which establishes the measurement problem generically) by tackling the specific, emergent 2026 technical problem: AI answer engine clicks from ChatGPT, Perplexity, and Gemini arrive with no HTTP referrer, land as direct traffic, and require a new tagging and proxy-signal methodology that the published ROI framework does not cover.",
+      "keywordRationale": "Someone searching this topic has already invested in AI search optimization, is seeing unexplained spikes in direct sessions, and wants a concrete tracking solution — not a philosophy lecture about why measurement matters. Almost no content addresses this specific problem: AI-sourced traffic arrives with no referrer, standard analytics call it direct, and without a proxy-signal framework the SMB cannot justify their GEO investment to any stakeholder.",
+      "outline": [
+        "What Is Dark Traffic in 2026 and Why AI Answer Engines Are Creating a New Attribution Crisis for SMBs",
+        "How to Isolate AI-Sourced Traffic in GA4: UTM Strategies and Direct-Traffic Segmentation Techniques",
+        "Proxy Signals That Prove GEO Is Working Even When HTTP Referrers Are Completely Missing",
+        "The 3-Source Attribution Stack: GA4 + Google Search Console + AI Mention Monitoring Tools",
+        "Building Your Monthly AI-Traffic Attribution Report: A Repeatable Template for SMBs"
+      ],
+      "trend": {
+        "direccion": "sin-volumen",
+        "cambioAnual": 0,
+        "nivelActual": 0
+      }
+    }
+  ]
+}

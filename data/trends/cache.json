@@ -172,12 +172,12 @@
   "US|landing page checklist": {
     "t": {
       "termino": "landing page checklist",
-      "direccion": "baja",
-      "cambioAnual": -97,
-      "nivelActual": 0,
+      "direccion": "sube",
+      "cambioAnual": 100,
+      "nivelActual": 4,
       "meses": 262
     },
-    "cuando": "2026-12-07T23:27:14.390Z"
+    "cuando": "2026-12-15T07:10:20.554Z"
   },
   "US|best whatsapp bsp latam": {
     "t": {
@@ -737,7 +737,7 @@
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-12-07T23:27:35.556Z"
+    "cuando": "2026-12-15T07:10:46.240Z"
   },
   "US|prompt engineering market": {
     "t": {
@@ -863,11 +863,11 @@
     "t": {
       "termino": "seo for small business 2026",
       "direccion": "baja",
-      "cambioAnual": -93,
+      "cambioAnual": -83,
       "nivelActual": 2,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:48.211Z"
+    "cuando": "2026-12-15T07:10:40.946Z"
   },
   "US|chatgpt ads for small business 2026": {
     "t": {
@@ -1011,13 +1011,13 @@
   },
   "US|does prompting matter for ai b2b marketing": {
     "t": {
-      "termino": "does prompting matter for AI B2B marketing",
-      "direccion": "sin-volumen",
-      "cambioAnual": 0,
-      "nivelActual": 0,
+      "termino": "does prompting matter for ai b2b marketing",
+      "direccion": "sube",
+      "cambioAnual": 100,
+      "nivelActual": 8,
       "meses": 262
     },
-    "cuando": "2026-11-02T20:00:09.370Z"
+    "cuando": "2026-12-15T07:10:38.855Z"
   },
   "US|landing page headline formula 2026": {
     "t": {
@@ -1077,17 +1077,17 @@
       "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-09T20:15:26.509Z"
+    "cuando": "2026-12-15T07:10:28.567Z"
   },
   "US|nike storytelling": {
     "t": {
       "termino": "nike storytelling",
-      "direccion": "sube",
-      "cambioAnual": 100,
-      "nivelActual": 5,
+      "direccion": "baja",
+      "cambioAnual": -95,
+      "nivelActual": 1,
       "meses": 262
     },
-    "cuando": "2026-12-07T23:27:23.147Z"
+    "cuando": "2026-12-15T07:10:30.563Z"
   },
   "US|first party data strategy small business 2026": {
     "t": {
@@ -1172,12 +1172,12 @@
   "US|copy.ai vs jasper for b2b": {
     "t": {
       "termino": "copy.ai vs jasper for b2b",
-      "direccion": "sube",
-      "cambioAnual": 100,
-      "nivelActual": 8,
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
       "meses": 262
     },
-    "cuando": "2026-11-30T22:59:43.691Z"
+    "cuando": "2026-12-15T07:10:34.630Z"
   },
   "US|ai marketing team structure smb 2026": {
     "t": {
@@ -1358,5 +1358,95 @@
       "meses": 262
     },
     "cuando": "2026-12-07T23:34:34.629Z"
+  },
+  "US|best seo tools for small businesses 2025 2026": {
+    "t": {
+      "termino": "best seo tools for small businesses 2025 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:10:36.688Z"
+  },
+  "US|ltv to cac ratio series b saas 2026": {
+    "t": {
+      "termino": "ltv to cac ratio series b saas 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:26.728Z"
+  },
+  "US|homepage vs landing page optimization smb 2026": {
+    "t": {
+      "termino": "homepage vs landing page optimization smb 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:28.288Z"
+  },
+  "US|ai competitive intelligence small business 2026": {
+    "t": {
+      "termino": "ai competitive intelligence small business 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:31.370Z"
+  },
+  "US|agentic ai b2b prospecting smb 2026": {
+    "t": {
+      "termino": "agentic ai b2b prospecting smb 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:32.926Z"
+  },
+  "US|ideal customer profile ai automation prompts 2026": {
+    "t": {
+      "termino": "ideal customer profile ai automation prompts 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:34.497Z"
+  },
+  "US|ai marketing tool roi formula smb paid campaigns 2026": {
+    "t": {
+      "termino": "ai marketing tool roi formula smb paid campaigns 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:36.104Z"
+  },
+  "US|whatsapp cloud api vs bsp latam smb 2026": {
+    "t": {
+      "termino": "whatsapp cloud api vs bsp latam smb 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:37.867Z"
+  },
+  "US|content attribution ai search dark traffic smb 2026": {
+    "t": {
+      "termino": "content attribution ai search dark traffic smb 2026",
+      "direccion": "sin-volumen",
+      "cambioAnual": 0,
+      "nivelActual": 0,
+      "meses": 262
+    },
+    "cuando": "2026-12-15T07:18:39.481Z"
   }
 }
