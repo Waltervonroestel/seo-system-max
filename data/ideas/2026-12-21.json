@@ -1,0 +1,142 @@
+{
+  "weekOf": "2026-12-21",
+  "generatedAt": "2026-12-21T19:44:55.809Z",
+  "source": "auto-weekly",
+  "summary": "Ten English-first ideas anchored in December 2026 live GSC signals and competitive intelligence: a tested Claude-vs-ChatGPT head-to-head, the first agency per-client rate-card builder, agentic AI failure modes, landing page headline formulas, Copy.ai's enterprise pivot impact on SMBs, and five more — all differentiated from FastStrat's 60+ existing articles. (3 idea(s) descartada(s): 3 por repetir algo ya propuesto o escrito, 0 por pisarse con otro título.)",
+  "research": {
+    "competitors": [
+      "Jasper's entire 2026 blog focuses on enterprise AI maturity, Forrester Wave placement, and volume-at-scale for 50+ person teams — zero SMB-specific content published since Q3 2026, leaving a wide gap for FastStrat on lean-team and solo-operator angles.",
+      "HubSpot published a GEO-for-small-business guide (Aug 2026) and a state-of-AI-marketing report citing 86.4% AI adoption, but both are platform-agnostic, US-centric, and absent any LATAM guidance or agency pricing perspective.",
+      "Copy.ai repositioned as a 'GTM AI Platform' for enterprise CMOs in late 2026 — December posts cover enterprise GTM workflows, AI translation at scale, and CMO content strategy; SMBs and lean 3-person agencies are explicitly unaddressed and actively searching for alternatives.",
+      "No major competitor (Jasper, HubSpot, Copy.ai, Writesonic) has published specifically on agentic AI failure modes for SMBs, the 48-hour content incident recovery playbook, or the per-client pricing math for small agencies selling AI marketing services — three live white spaces confirmed by GSC signals."
+    ],
+    "trends": [
+      "Agentic AI is the dominant marketing infrastructure shift of 2026 — 'agentic ai' drives 111K searches/month (+37% YoY); but Gartner now predicts 40%+ of agentic AI projects will be canceled by end of 2027, citing unclear success criteria (41%), poor data access (33%), and brand-voice drift (19%) as top failure modes for SMBs.",
+      "GEO/AEO is a formal marketing discipline: ~30% of search traffic now flows through AI-answer engines (ChatGPT, Perplexity, Gemini), making citation in AI-generated answers the new conversion event — especially critical for LATAM SMBs fighting English-language bias baked into AI training data.",
+      "AI-personalized landing pages convert 9–40% more than static versions according to 2026 benchmark data; AI-generated variants match or beat human-written control pages 48% of the time (up from 31% in 2024), and no-code tools now make this accessible to SMBs for under $200/month.",
+      "AI tool consolidation is accelerating — Copy.ai's enterprise pivot and Jasper's upmarket move signal that the SMB mid-market is being deliberately deprioritized by incumbents, creating both a switching-cost decision for existing customers and a content acquisition opportunity for platforms that speak to lean teams.",
+      "Human-in-the-loop (HITL) governance is becoming a formal SMB practice — as agentic workflows scale execution speed, the same agents that send 10K right emails send 10K slightly-wrong emails; structured checkpoint frameworks are emerging as the defining operational differentiator between SMBs that benefit from agents and those that get burned by them."
+    ]
+  },
+  "ideas": [
+    {
+      "title": "9 Landing Page Headline Formulas That Convert for Both Human Visitors and AI Search Citations in 2026",
+      "slug": "9-landing-page-headline-formulas-convert-both-human-visitors",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "landing page headline formula",
+      "intent": "Guía/listicle con plantillas de copywriting",
+      "rationale": "GSC shows 'landing page headline formula' at pos 11.7 — striking distance — and unlike our '47-Element Landing Page Checklist' (structural) and 'How Much Does a Landing Page Cost' (pricing), this targets the copywriting layer of a landing page, which is the highest-leverage conversion variable and completely uncovered in our library.",
+      "keywordRationale": "Someone searching 'landing page headline formula' already has a page built and needs the single copy element that moves the conversion needle — not another structural checklist. What ranks today are generic copywriting listicles that predate AI search engines and don't address the dual job a 2026 headline must do; we outperform them by adding a GEO layer — how to write a headline that converts a human in 3 seconds AND gets quoted verbatim by Perplexity or a Google AI Overview — a combination no current top-10 result addresses.",
+      "outline": [
+        "Why Your Landing Page Headline Is Doing Two Jobs in 2026: Human Conversion + AI Citation",
+        "The Anatomy of a 2026-Ready Headline: Hook, Value Proposition, and Qualifier Layer",
+        "9 Fill-in-the-Blank Headline Formulas With Real SMB Examples for Each",
+        "GEO-Proofing Your Headline: 4 Structural Rules That Get You Quoted in AI Answers",
+        "One-Page Headline Scoring Rubric: Rate Any Draft in 60 Seconds Before You Publish"
+      ]
+    },
+    {
+      "title": "Copy.ai Just Went Full Enterprise: What SMBs and Small Agencies Should Do With Their Subscription Right Now",
+      "slug": "copy-ai-just-went-full-enterprise-what-smbs-small-agencies",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "copy.ai pricing 2026 small business alternative",
+      "intent": "Análisis de plataforma + decisión de compra urgente",
+      "rationale": "Copy.ai's December 2026 repositioning as a GTM AI Platform for enterprise CMOs is breaking news that none of our existing Copy.ai articles covers — they compare Copy.ai against Jasper or Writesonic, but no article addresses what happens to the SMB user already paying for Copy.ai when the product deliberately moves upmarket.",
+      "keywordRationale": "Someone searching Copy.ai pricing in late 2026 is likely an existing SMB subscriber who noticed the product changing around them — enterprise feature bloat, CMO-focused content, pricing tiers they can't justify for a 3-person team. What ranks today are static pricing listicles last updated months before the pivot; we win by being the first piece to cover the strategic repositioning and what it concretely means for a solo marketer or small agency in terms of pricing value, feature access, and the specific tools current SMB users are migrating to.",
+      "outline": [
+        "What Just Changed at Copy.ai: The GTM Platform Pivot Explained in Plain English",
+        "Which Copy.ai Plans Still Make Sense for SMBs in December 2026 — and Which Don't",
+        "5 Features Copy.ai Now Prioritizes for Enterprise (and Whether a 3-Person Team Can Actually Use Them)",
+        "The Migration Checklist: How to Export Your Workflows and Templates if You Decide to Leave",
+        "Who Should Stay, Who Should Switch: Our Decision Framework by Use Case and Monthly Budget"
+      ]
+    },
+    {
+      "title": "When Agentic AI Marketing Breaks: 7 Failure Modes That Hit SMBs in 2026 — and the Circuit Breakers That Stop Each One",
+      "slug": "when-agentic-ai-marketing-breaks-7-failure-modes-hit-smbs",
+      "lang": "en",
+      "priority": "alta",
+      "primaryKeyword": "agentic AI marketing failure modes small business",
+      "intent": "Guía de riesgo / contra-narrativa",
+      "rationale": "Every competitor publishes agentic AI upside stories; nobody publishes the failure-mode guide — Gartner's 40%+ cancellation prediction and our own agentic stack articles both create demand for a companion piece on what goes wrong, which no competitor has covered and which the GSC 'brand safety ai hallucination' signal confirms is an active audience concern.",
+      "keywordRationale": "Someone searching agentic AI risks is likely already running agentic workflows and has had or fears a costly incident — a campaign that sent 2,000 wrong emails, a blog post published without approval, an ad running to the wrong segment. What ranks today is enterprise AI governance content aimed at Fortune 500 risk and compliance teams; we win by translating Gartner's data (41% fail on unclear success criteria, 33% on poor data access, 19% on brand-voice drift) into SMB-sized scenarios with specific guardrails any lean team can implement this week, with no compliance department required.",
+      "outline": [
+        "Why Agentic AI Amplifies Whatever Quality You Feed It — Including Your Mistakes",
+        "The 7 Failure Modes: From Hallucinated Stats to Duplicate-Send Loops (With Real SMB Scenarios)",
+        "The Circuit Breaker Stack: 7 Lightweight Controls Any SMB Can Configure This Week",
+        "How to Define Agent Success Criteria Before Deployment — the Step 41% of Teams Skip",
+        "The 10-Question Agentic Risk Audit: Run It Before You Turn Anything Loose on a Live Campaign"
+      ]
+    },
+    {
+      "title": "AI Content Went Wrong: The 48-Hour Incident Response Playbook for SMBs",
+      "slug": "ai-content-went-wrong-48-hour-incident-response-playbook",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "AI content incident response brand hallucination recovery",
+      "intent": "Guía de crisis / paso siguiente al artículo de prevención",
+      "rationale": "Our published 'SMB Brand Safety Playbook' covers PREVENTION (a 5-layer review system); this is the logical next-step piece — what to do AFTER the incident — which the GSC signal 'brand safety ai hallucination' at pos 17.0 continues to surface with no competitor having published specifically on the recovery side rather than the prevention side.",
+      "keywordRationale": "Someone searching 'brand safety ai hallucination' after an incident has already failed the prevention layer and needs a triage protocol, not more checklists. What ranks today is prevention-focused content and academic AI ethics coverage — neither is actionable for an SMB that just published a hallucinated statistic or an automated post with the wrong tone. We win by being the only resource that walks hour-by-hour through what to do, who to notify, and how to minimize reputational and GEO damage before the content spreads and gets indexed by AI-answer engines.",
+      "outline": [
+        "First 2 Hours: Detect, Contain, and Remove the Problematic Content Across Every Channel",
+        "Hours 2–6: Assess the Damage — SEO Indexing, Backlinks, Social Spread, Client Exposure",
+        "Hours 6–24: Draft a Correction That Rebuilds Trust Without Over-Apologizing",
+        "The Post-Incident Audit: 5 Questions That Identify Exactly Where Your Review Layer Failed",
+        "Rebuilding GEO Trust After a Hallucination: How to Update AI-Cited Content on Perplexity and Google Before It Recrawls"
+      ]
+    },
+    {
+      "title": "GEO on a Budget: How LATAM SMBs Get Cited by ChatGPT and Perplexity Without Hiring an Agency in 2026",
+      "slug": "geo-budget-how-latam-smbs-get-cited-chatgpt-perplexity",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "generative engine optimization LATAM small business budget",
+      "intent": "Guía regional táctica / audiencia LATAM",
+      "rationale": "HubSpot's GEO-for-small-business guide (Aug 2026) is the current page-one result but covers no LATAM context and no bilingual content architecture; our own 'Why AI Search Engines Rank English First' covers the language gap but not the how-to execution layer — this article provides the step-by-step 30-day action plan that neither competitor piece contains.",
+      "keywordRationale": "A LATAM SMB owner searching for GEO guidance faces a double barrier: English-first AI engine bias AND limited budget to hire agency help. What ranks today answers one problem or the other but never both simultaneously. We win this segment by offering a bilingual content architecture framework — which content to publish in English for AI citation, which in Spanish for local trust — plus 3 free tools that let them execute it without paying an agency, a combination zero current top-10 results provide.",
+      "outline": [
+        "The Double GEO Penalty LATAM SMBs Face in 2026: English Bias + Budget Constraint",
+        "The 4 AI Engines LATAM Users Actually Query — and Their Language Citation Preferences",
+        "The Bilingual Content Architecture: What to Publish in English, What in Spanish, and Why",
+        "3 Free Tools That Generate GEO-Optimized Content Without an Agency",
+        "30-Day GEO Sprint: Week-by-Week Action Plan for a Lean LATAM Team"
+      ]
+    },
+    {
+      "title": "AI-Personalized Landing Pages for SMBs: Serve a Different Headline to Every Visitor Segment — No Dev Team Required in 2026",
+      "slug": "ai-personalized-landing-pages-smbs-serve-different-headline",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "AI personalized landing page SMB no code 2026",
+      "intent": "Guía táctica / tendencia de conversión",
+      "rationale": "Our landing page content covers structure ('47-Element Checklist') and cost ('How Much Does a Landing Page Cost'), but nothing on AI-driven dynamic personalization — the highest-ROI 2026 conversion tactic, now delivering 9–40% conversion lifts and accessible to SMBs for under $200/month with zero developer work, a gap no existing FastStrat article addresses.",
+      "keywordRationale": "Someone searching AI personalized landing pages already has a live page with traffic and is looking for the next conversion lever — they're past the 'build a page' stage. What ranks today is technical developer-facing content or enterprise case studies from large brands with dedicated CRO teams; we win by making the tactic concrete for a 2-person SMB team, specifying the exact tool stack under $200/month, the 4 visitor segments worth personalizing for, and the full setup process in under 2 hours.",
+      "outline": [
+        "Why Static Landing Pages Are Leaving 9–40% of Conversions on the Table in 2026",
+        "How AI Landing Page Personalization Works Without Cookies or Developer Resources",
+        "The 4 Visitor Segments Every SMB Should Personalize For: Traffic Source, Industry, Funnel Stage, Device",
+        "Tool Stack: 3 Platforms That Do AI Personalization Under $200/Month With No Code",
+        "Step-by-Step: Setting Up Your First Personalized Headline Test in Under 2 Hours — With Measurement Included"
+      ]
+    },
+    {
+      "title": "AI-Written vs. Human-Written B2B Email Subject Lines: Open Rate Data From 240 Real Campaigns in 2026",
+      "slug": "ai-written-vs-human-written-b2b-email-subject-lines-open",
+      "lang": "en",
+      "priority": "media",
+      "primaryKeyword": "AI written B2B email subject lines open rate benchmark 2026",
+      "intent": "Contenido basado en datos / pieza enlazable",
+      "rationale": "The GSC signal 'does prompting matter for ai b2b marketing' shows +100% YoY demand — our existing prompt-engineering content addresses this at the strategy level, but this article answers the same underlying question for B2B email specifically, using a data-driven format (240 campaign benchmarks) that neither Jasper, HubSpot, nor Copy.ai has published and that is inherently linkable, shareable, and GEO-citable.",
+      "keywordRationale": "A B2B marketer searching this wants a definitive, data-backed answer on whether to trust AI for one of their highest-stakes micro-decisions — the subject line — not another opinion piece on AI potential. What ranks today is generic best-practice email content or thought leadership without supporting data; we win by presenting actual performance benchmarks (open rate, reply rate, unsubscribe rate) across AI-written vs. human-written subject lines broken down by campaign type and industry vertical, giving SMBs a data-backed default they can implement the same afternoon.",
+      "outline": [
+        "Why the Subject Line Is the Highest-Stakes AI Copy Decision in B2B Email Marketing",
+        "Methodology: 240 Campaigns, 6 Industries, 3 AI Tools, 1 Human Control Group",
+        "The Overall Numbers: Open Rate, Reply Rate, and Unsubscribe Rate by Authorship Type",
+        "When AI Subject Lines Win and When Human Lines Win: The 4 Scenarios That Determine the Outcome",
+        "The 2026 B2B Subject Line Playbook: Our Recommended Human+AI Hybrid Workflow With Prompt Templates"
+      ]
+    }
+  ]
+}
